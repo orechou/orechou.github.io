@@ -1,273 +1,188 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-  
-  <link rel="stylesheet" href=/lib/font-awesome/css/all.min.css>
-
-  
-  <link rel="preload" href="/lib/font-awesome/webfonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/lib/font-awesome/webfonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/lib/font-awesome/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/lib/JetBrainsMono/web/woff2/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-
-  
-  
-
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title> 第一篇日记 | 奥力手记</title>
-  <link rel = 'canonical' href = 'https://www.orechou.com/diary/2026/03-19-the-first-diary/'>
-  <meta name="description" content="所有的文字，致来客，也致十年后的自己.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="all,follow">
-  <meta name="googlebot" content="index,follow,snippet,archive">
   
-<meta property="og:title" content="第一篇日记">
-<meta property="og:description" content="Hugo 主题开发了 Diary 模块，这是我的第一篇日记。
-明天继续更新吧。
-">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://www.orechou.com/diary/2026/03-19-the-first-diary/">
-<meta property="og:site_name" content="奥力手记"><meta property="article:published_time" content="2026-03-19T00:00:00Z"><meta property="article:modified_time" content="2026-03-19T00:00:00Z">
-
+  <title>第一篇日记 · 奥力手记</title>
+  
+  <meta name="description" content="Hugo 主题开发了 Diary 模块，这是我的第一篇日记。
+明天继续更新吧。">
+  
+  
+  <link rel="canonical" href="https://www.orechou.com/diary/2026/03-19-the-first-diary/">
+  <meta property="og:site_name" content="奥力手记">
+  <meta property="og:title" content="第一篇日记">
+  <meta property="og:url" content="https://www.orechou.com/diary/2026/03-19-the-first-diary/">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="Hugo 主题开发了 Diary 模块，这是我的第一篇日记。
+明天继续更新吧。">
+  
+    <meta property="og:image" content="https://www.orechou.com/images/og-default.png">
+  
   
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="第一篇日记">
 	<meta name="twitter:description" content="Hugo 主题开发了 Diary 模块，这是我的第一篇日记。
 明天继续更新吧。">
 
-  
-
-
-  
-  
-  
-  
-    
-  
-  
-  <link rel="stylesheet" href="/css/styles.b16f83e38b9fcc67ee4a461557786a6efb0ead2843a7b62011a171bd9449a8db2fedcfc3593f64324acbb1e453c9856810f4bf02fc8fd7d7c63ce92afa933706.css" integrity="sha512-sW&#43;D44ufzGfuSkYVV3hqbvsOrShDp7YgEaFxvZRJqNsv7c/DWT9kMkrLseRTyYVoEPS/AvyP19fGPOkq&#43;pM3Bg==" crossorigin="anonymous">
-
-  
-  
-
-  <link rel="icon" type="image/x-icon" href="https://www.orechou.com/images/favicon.ico" />
-<link rel="shortcut icon" type="image/x-icon" href="https://www.orechou.com/images/favicon.ico" />
-
-  
-  
-  
-  
-  
-
-  
+  <link rel="icon" href="/favicon.ico">
+  <link rel="alternate" type="application/rss+xml" title="奥力手记" href="https://www.orechou.com/index.xml">
   <script>
-    (function() {
-      try {
-        
-        var savedTheme = localStorage.getItem('theme');
-        var systemTheme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        var theme = savedTheme || systemTheme;
-
-        
-        if (theme === 'white' || theme === 'classic') {
-          theme = 'light';
-          localStorage.setItem('theme', theme);
-        }
-
-        
-        if (theme && theme !== 'default') {
-          document.documentElement.classList.add('theme-' + theme);
-        }
-      } catch (e) {
-        
-      }
-    })();
+    try {
+      const theme = localStorage.getItem('kami-theme') || localStorage.getItem('theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
   </script>
-
   
-  <script>
-    document.documentElement.dataset.copyLabel = "Copy";
-    document.documentElement.dataset.copiedLabel = "Copied!";
-    document.documentElement.dataset.copyError = "Error";
-    document.documentElement.dataset.searchTitle = "Search";
-    document.documentElement.dataset.searchLoading = "Loading…";
-    document.documentElement.dataset.searchNoResults = "No results found";
-    document.documentElement.dataset.searchError = "Search index failed to load.";
-    document.documentElement.dataset.webmentionsEmpty = "No mentions yet";
-    document.documentElement.dataset.webmentionsAnon = "Mention";
-  </script>
+  
+  
+  
+  <link rel="stylesheet" href="/css/kami-theme.min.afa130b2be7a9eccc2e8cad4145fbd242c285498d659da3150c85d41e95bf515.css" integrity="sha256-r6Ewsr56nszC6MrUFF&#43;9JCwoVJjWWdoxUMhdQelb9RU=">
+  
+  <noscript><style>.header-actions { display: none; }</style></noscript>
 </head>
 
-<body class="max-width mx-auto px3">
-  
-  <div id="reading-progress" class="reading-progress" aria-hidden="true" hidden></div>
-
-  
-  <div class="theme-switcher">
-    
-  </div>
-
-  <div class="content index py4">
-
-    <header id="header">
-  <a href="https://www.orechou.com/" class="h-card" rel="me">
-  
-    <div id="logo" style="background-image: url(https://www.orechou.com/images/logo.png)"></div>
-  
-  <div id="title">
-    <h1 class="p-name">奥力手记</h1>
-  </div>
-  </a>
-  <div id="nav">
-    <ul>
-      <li class="icon">
-        <a href="#" aria-label="Menu"><i class="fas fa-bars fa-2x" aria-hidden="true"></i></a>
-      </li>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true" hidden></div>
+  <header class="site-header">
+  <div class="frame masthead">
+    <div class="site-brand">
       
-        <li><a href="/">Home</a></li>
+      <a class="wordmark site-title" href="/">奥力手记</a>
       
-        <li><a href="/posts">Posts</a></li>
+    </div>
+    <nav class="site-nav" aria-label="主导航">
       
-        <li><a href="/weekly">Weekly</a></li>
+        
+        
+        <a href="/">首页</a>
       
-        <li><a href="/diary">Diary</a></li>
+        
+        
+        <a href="/posts/">文章</a>
       
-        <li><a href="/neodb">Library</a></li>
+        
+        
+        <a href="/weekly/">周刊</a>
       
-        <li><a href="/paintings">Paintings</a></li>
+        
+        
+        <a href="/diary/" aria-current="location">日记</a>
       
-        <li><a href="/about">About</a></li>
+        
+        
+        <a href="/neodb/">书影音</a>
       
-    </ul>
+        
+        
+        <a href="/paintings/">画廊</a>
+      
+    </nav>
+    <div class="header-actions">
+      
+        <button type="button" class="header-button" data-search-open aria-label="搜索" aria-haspopup="dialog" disabled><span class="search-icon" aria-hidden="true"></span><span class="search-button-label">搜索</span></button>
+      
+      <button type="button" class="header-button theme-button" data-theme-toggle aria-label="深色模式" aria-pressed="false" title="深色模式" disabled><span class="theme-icon" aria-hidden="true"></span></button>
+    </div>
   </div>
 </header>
 
-
-
+  <main class="frame main" id="main" tabindex="-1">
     
-<article class="diary-single">
-  <header class="diary-single-header">
-    <h1>第一篇日记</h1>
-    <div class="diary-single-meta">
-      <time datetime="2026-03-19 00:00:00 &#43;0000 UTC">2026-03-19</time>
+  
+  
+  
+  <article class="article" aria-labelledby="article-title">
+    <header class="article-title">
       
-        <span class="meta-sep">·</span>
-        <span class="diary-location">ChongQing</span>
-      
-      
-        <span class="meta-sep">·</span>
-        <span class="diary-weather">☁️</span>
+        <div class="article-byline">
+          <a href="/diary/">日记</a>
+          
+        </div>
       
       
-        <span class="meta-sep">·</span>
-        <span class="diary-mood">😄</span>
+      <h1 id="article-title">第一篇日记</h1>
       
-    </div>
-  </header>
-
-  <div class="content diary-content">
-    <p>Hugo 主题开发了 Diary 模块，这是我的第一篇日记。</p>
-<p>明天继续更新吧。</p>
-
-  </div>
-</article>
+      
+        <div class="article-meta">
+          
+  <time datetime="2026-03-19">2026-03-19</time>
 
 
-    <footer id="footer">
-  <div class="footer-left">
-    Copyright  &copy; 2026  奥力手记 
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-         
-        <li><a href="/">Home</a></li>
-         
-        <li><a href="/posts">Posts</a></li>
-         
-        <li><a href="/weekly">Weekly</a></li>
-         
-        <li><a href="/diary">Diary</a></li>
-         
-        <li><a href="/neodb">Library</a></li>
-         
-        <li><a href="/paintings">Paintings</a></li>
-         
-        <li><a href="/about">About</a></li>
+          <span>OreChou</span>
+          
+          
+          <span>ChongQing</span>
+          <span>☁️</span>
+          <span>😄</span>
+        </div>
+      
+    </header>
+    <div class="article-layout">
+      
+      <div class="article-main">
         
-      </ul>
-    </nav>
-  </div>
+        <div class="prose" data-article-body data-copy="复制" data-copied="已复制" data-copy-error="复制失败" data-close="关闭"><p>Hugo 主题开发了 Diary 模块，这是我的第一篇日记。</p>
+<p>明天继续更新吧。</p>
+</div>
+        
+        
+          <nav class="article-neighbours" aria-label="相邻文章">
+            
+            <a rel="next" href="/diary/2026/03-20-a-dream/"><span>下一篇 →</span>一个梦</a>
+          </nav>
+        
+        
+
+      </div>
+    </div>
+  </article>
+
+  </main>
+  <footer class="frame site-footer">
+  <a class="footer-title site-title" href="/">奥力手记</a>
+  <small>© 2026 OreChou</small>
+  <nav aria-label="页脚链接">
+    <a href="https://orechou.com/">个人主页 <span aria-hidden="true">↗</span></a>
+    
+      <a href="https://github.com/orechou">GitHub <span aria-hidden="true">↗</span></a>
+    
+      
+    
+      
+    
+    <a href="/index.xml">RSS</a>
+    
+      
+        <details class="footer-music">
+          <summary>音乐</summary>
+          <ul><li><span>生活在别处的你 · 毛不易/中岛美嘉</span><audio controls preload="none" src="/music/another-me.mp3" aria-label="生活在别处的你"></audio></li></ul>
+        </details>
+      
+    
+  </nav>
 </footer>
 
-
+  <dialog class="search-dialog" aria-label="搜索" data-search data-index="/searchindex.json" data-empty="没有找到相关文章。" data-error="搜索索引加载失败。">
+  <div class="search-heading">
+    <label class="search-field" for="search-query">
+      <span class="search-icon" aria-hidden="true"></span>
+      <input id="search-query" type="search" aria-label="搜索" placeholder="搜索标题或正文…" autocomplete="off" autofocus>
+    </label>
+    <form method="dialog">
+      <button type="submit" class="search-close" aria-label="关闭"><kbd aria-hidden="true">Esc</kbd></button>
+    </form>
   </div>
-
-  
-
-
-<script>window.musicData = [{"artist":"毛不易/中岛美嘉","cover":"/images/music/another-me.jpg","src":"/music/another-me.mp3","title":"生活在别处的你"}];</script>
-<audio id="music-player-audio" style="display:none"></audio>
-<script src="/js/music-player.8dfee7676a1480e0b5e02a15d3e6071d5c63c1e6ccb05de288c2b4b52aeb947c0ae6ddb71c803a2dbc57bb162bf18392f0cfa1ef1c332936c5c9ca30d6d2c13b.js" integrity="sha512-jf7nZ2oUgOC14CoV0&#43;YHHVxjwebMsF3iiMK0tSrrlHwK5t23HIA6LbxXuxYr8YOS8M&#43;h7xwzKTbFycow1tLBOw==" crossorigin="anonymous" defer></script>
-
-
-
-
-  
-
-<div class="search-modal" id="search-modal" hidden aria-hidden="true" data-index-url="/searchindex.json">
-  <div class="search-modal-overlay" data-search-close></div>
-  <div class="search-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
-    <span id="search-modal-title" class="sr-only">Search</span>
-    <div class="search-modal-header">
-      <i class="fas fa-search search-modal-icon" aria-hidden="true"></i>
-      <input
-        type="search"
-        class="search-modal-input"
-        id="search-modal-input"
-        autocomplete="off"
-        autocapitalize="off"
-        autocorrect="off"
-        spellcheck="false"
-        placeholder="Search posts…"
-        aria-label="Search"
-        role="combobox"
-        aria-expanded="true"
-        aria-controls="search-modal-results"
-        aria-autocomplete="list"
-      >
-      <kbd class="search-modal-esc" data-search-close>ESC</kbd>
-    </div>
-    <div class="search-modal-body">
-      <ul class="search-modal-results" id="search-modal-results" role="listbox" aria-label="Search"></ul>
-      <div class="search-modal-status" id="search-modal-status" role="status" aria-live="polite"></div>
-    </div>
-    <div class="search-modal-footer">
-      <span class="search-modal-hint"><kbd>&#8593;</kbd><kbd>&#8595;</kbd> navigate</span>
-      <span class="search-modal-hint"><kbd>&#8629;</kbd> open</span>
-      <span class="search-modal-hint"><kbd>esc</kbd> close</span>
-    </div>
+  <div class="search-body">
+    <p class="search-status" role="status"></p>
+    <ul class="search-results"></ul>
   </div>
-</div>
-
-
-
-  <script src="/js/common.40c732ca995a53961183fd69ede8829f49ce6a6c8badaf4b1060c58d10ed4cfad4e5b1dc1a43e98d6f01e9174d96176b4705ce1fe4f4e232fa1220017d71fb38.js" integrity="sha512-QMcyyplaU5YRg/1p7eiCn0nOamyLra9LEGDFjRDtTPrU5bHcGkPpjW8B6RdNlhdrRwXOH&#43;T04jL6EiABfXH7OA==" crossorigin="anonymous" defer></script>
-
-  <script src="/js/spa-router.03b8597931cd0e6d4e395651499d5910e423e0c708fc1a34d10e1e79e77fccfaf61c1b9f90edef16a6ed10a8f1326f482c65c8b2ce7d673a39be03260253bf42.js" integrity="sha512-A7hZeTHNDm1OOVZRSZ1ZEOQj4McI/Bo00Q4eeed/zPr2HBufkO3vFqbtEKjxMm9ILGXIss59Zzo5vgMmAlO/Qg==" crossorigin="anonymous" defer></script>
-
-  <script src="/js/code-copy.96d7d11c59f8d6f59359bda77ef8cc404a7f10a3a11ddaefe26ed3484e61f3671391cc1661eb9f33cd40ef8f066b79321c3d54f13327b9c88dd8d465348f8bbf.js" integrity="sha512-ltfRHFn41vWTWb2nfvjMQEp/EKOhHdrv4m7TSE5h82cTkcwWYeufM81A748Ga3kyHD1U8TMnuciN2NRlNI&#43;Lvw==" crossorigin="anonymous" defer></script>
-
-  <script src="/js/main.97869f69e9e01fc10f29110a65133ed002d32b7637ec1de997a8a4fdbb8020f4f6626012d86fc4b72b802dac445ff33f03df797e7877e728892e29330ed06340.js" integrity="sha512-l4afaengH8EPKREKZRM&#43;0ALTK3Y37B3pl6ik/buAIPT2YmAS2G/EtyuALaxEX/M/A995fnh35yiJLikzDtBjQA==" crossorigin="anonymous" defer></script>
-
-  <script src="/js/reading-progress.e2ccd9f870ae689c9be16a5a567df2cb2a885c43064c773d82f6dcdb6229b72aa4ef375b5374b6ed526393ddfbe28f34d5f6c4026ed730e02ac9f54fbb2caea8.js" integrity="sha512-4szZ&#43;HCuaJyb4WpaVn3yyyqIXEMGTHc9gvbc22Iptyqk7zdbU3S27VJjk9374o801fbEAm7XMOAqyfVPuyyuqA==" crossorigin="anonymous" defer></script>
+</dialog>
 
   
-  <script src=/lib/fuse/fuse.basic.min.js defer></script>
-  <script src="/js/search.4ece7f32e0c97ee0631d11686863f9639bd2e672b514928e21c367d2de1b1dd9231231525033691679a6b45c89ab1b80b5c06603c448a1a6e13993843c73d8ce.js" integrity="sha512-Ts5/MuDJfuBjHRFoaGP5Y5vS5nK1FJKOIcNn0t4bHdkjEjFSUDNpFnmmtFyJqxuAtcBmA8RIoabhOZOEPHPYzg==" crossorigin="anonymous" defer></script>
+<script src="/js/kami.min.5e7686dbd4b9c6d29c09d3d78571fee61af557918be7263a08bbac9dd229ca29.js" integrity="sha256-XnaG29S5xtKcCdPXhXH&#43;5hr1V5GL5yY6CLusndIpyik=" defer></script>
 
-  
-  
 </body>
 </html>

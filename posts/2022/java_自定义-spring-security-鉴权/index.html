@@ -1,559 +1,380 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-  
-  <link rel="stylesheet" href=/lib/font-awesome/css/all.min.css>
-
-  
-  <link rel="preload" href="/lib/font-awesome/webfonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/lib/font-awesome/webfonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/lib/font-awesome/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/lib/JetBrainsMono/web/woff2/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-
-  
-  
-
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title> 自定义 Spring Security 鉴权 | 奥力手记</title>
-  <link rel = 'canonical' href = 'https://www.orechou.com/posts/2022/java_%E8%87%AA%E5%AE%9A%E4%B9%89-spring-security-%E9%89%B4%E6%9D%83/'>
-  <meta name="description" content="所有的文字，致来客，也致十年后的自己.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="all,follow">
-  <meta name="googlebot" content="index,follow,snippet,archive">
   
-<meta property="og:title" content="自定义 Spring Security 鉴权">
-<meta property="og:description" content="背景 当我们使用 Spring 技术栈搭建单体的系统或服务时，若系统涉及到登录鉴权等功能，一般会使用 SpringSecurity 搭配一个 RBAC 的权限模型，很容易实现一套 OAuth2 鉴权、授权的流程。 随着业务扩展，单体的服务作为一个微服务并入一个大的系统之后。我们为保证其他业务能够调用该单体服务，但是又无法让其他系统来使用该服务已有鉴权，从而引入其他微服务都用基础的鉴权服务。根据业务场景的区分，当单体服务内部使用的时候走 SpringSecurity 的鉴权，单体服务外部调用的时候使用基础鉴权服务鉴权。
-基础 要根据不同的场景启用或绕过 SpringSecurity。我们可以首先想到能否通过 URL 来区分不同的场景，使用 HttpSecurity 的 permitAll() 和 authenticated() 来让不同路径的接口是否需要走鉴权。除此之外，可以去修改 SpringSecurity 的 Filter ，使用自定义 Filter 或者用动态代理对 Filter 进行增强。
-实现 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 @Aspect @Component @Slf4j public class AuthorizationHeaderAspect { /** * 基础鉴权服务 Feign 调用业务 */ @Autowired private OauthFeignBiz oauthFeignBiz; @Pointcut(&#34;execution(* org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter.doFilter(..))&#34;) public void securityOauth2DoFilter() { } @Pointcut(&#34;execution(* org.springframework.security.web.access.intercept.FilterSecurityInterceptor.doFilter(..))&#34;) public void securitySecurityInterceptor2DoFilter() { } @Around(&#34;securityOauth2DoFilter()&#34;) public void enhanceSecurityOauth2DoFilter(ProceedingJoinPoint joinPoint) throws Throwable { Object[] args = joinPoint.getArgs(); if (args == null || args.length != 3 || !(args[0] instanceof HttpServletRequest &amp;&amp; args[1] instanceof javax.servlet.ServletResponse &amp;&amp; args[2] instanceof FilterChain)) { joinPoint.proceed(); return; } HttpServletRequest request = (HttpServletRequest) args[0]; String accessToken = request.getHeader(&#34;Authorization&#34;); if (StringUtils.isNotBlank(request.getParameter(&#34;sceneId&#34;)) &amp;&amp; StringUtils.isNotBlank(request.getParameter(&#34;sceneType&#34;))) { // 这里我们可以根据业务场景确定走哪种鉴权方式 SecurityUtils.setBaseAuth(true); } else { SecurityUtils.setBaseAuth(false); } if (SecurityUtils.isBaseAuth()) { Response&lt;CheckTokenResponse&gt; checkTokenResponse = oauthFeignBiz.checkToken(accessToken); if (checkTokenResponse.getCode() == 0) { SecurityUtils.setBaseAuth((true)); ((FilterChain) args[2]).doFilter((ServletRequest) args[0], (ServletResponse) args[1]); } else { throw new Exception(&#34;鉴权失败&#34;); } } else { // 让原 Filter 的逻辑继续执行 joinPoint.proceed(); } } @Around(&#34;securitySecurityInterceptor2DoFilter()&#34;) public void enhanceSecuritySecurityInterceptor2DoFilter(ProceedingJoinPoint joinPoint) throws Throwable { Object[] args = joinPoint.getArgs(); if (args == null || args.length != 3 || !(args[0] instanceof HttpServletRequest &amp;&amp; args[1] instanceof javax.servlet.ServletResponse &amp;&amp; args[2] instanceof FilterChain)) { joinPoint.proceed(); return; } if (!SecurityUtils.isBaseOauth()) { joinPoint.proceed(); return; } ((FilterChain) args[2]).doFilter((ServletRequest) args[0], (ServletResponse) args[1]); } } ">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://www.orechou.com/posts/2022/java_%E8%87%AA%E5%AE%9A%E4%B9%89-spring-security-%E9%89%B4%E6%9D%83/">
-<meta property="og:site_name" content="奥力手记"><meta property="article:tag" content="Java"><meta property="article:tag" content="Spring"><meta property="article:published_time" content="2022-06-01T17:00:00Z"><meta property="article:modified_time" content="2022-06-01T17:00:00Z">
-
+  <title>自定义 Spring Security 鉴权 · 奥力手记</title>
+  
+  <meta name="description" content="背景 当我们使用 Spring 技术栈搭建单体的系统或服务时，若系统涉及到登录鉴权等功能，一般会使用 SpringSecurity 搭配一个 RBAC 的权限模型，很容易实现一套 OAuth2 鉴权、授权的流程。 随着业务扩展，单体的服务作为一个微服务并入一个大的系统之后。我们为保证其他业务能够调用该单体服务 …">
+  
+  
+  <link rel="canonical" href="https://www.orechou.com/posts/2022/java_%E8%87%AA%E5%AE%9A%E4%B9%89-spring-security-%E9%89%B4%E6%9D%83/">
+  <meta property="og:site_name" content="奥力手记">
+  <meta property="og:title" content="自定义 Spring Security 鉴权">
+  <meta property="og:url" content="https://www.orechou.com/posts/2022/java_%E8%87%AA%E5%AE%9A%E4%B9%89-spring-security-%E9%89%B4%E6%9D%83/">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="背景 当我们使用 Spring 技术栈搭建单体的系统或服务时，若系统涉及到登录鉴权等功能，一般会使用 SpringSecurity 搭配一个 RBAC 的权限模型，很容易实现一套 OAuth2 鉴权、授权的流程。 随着业务扩展，单体的服务作为一个微服务并入一个大的系统之后。我们为保证其他业务能够调用该单体服务 …">
+  
+    <meta property="og:image" content="https://www.orechou.com/images/og-default.png">
+  
   
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="自定义 Spring Security 鉴权">
-	<meta name="twitter:description" content="背景 当我们使用 Spring 技术栈搭建单体的系统或服务时，若系统涉及到登录鉴权等功能，一般会使用 SpringSecurity 搭配一个 RBAC 的权限模型，很容易实现一套 OAuth2 鉴权、授权的流程。 随着业务扩展，单体的服务作为一个微服务并入一个大的系统之后。我们为保证其他业务能够调用该单体服务，但是又无法让其他系统来使用该服务已有鉴权，从而引入其他微服务都用基础的鉴权服务。根据业务场景的区分，当单体服务内部使用的时候走 SpringSecurity 的鉴权，单体服务外部调用的时候使用基础鉴权服务鉴权。
-基础 要根据不同的场景启用或绕过 SpringSecurity。我们可以首先想到能否通过 URL 来区分不同的场景，使用 HttpSecurity 的 permitAll() 和 authenticated() 来让不同路径的接口是否需要走鉴权。除此之外，可以去修改 SpringSecurity 的 Filter ，使用自定义 Filter 或者用动态代理对 Filter 进行增强。
-实现 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 @Aspect @Component @Slf4j public class AuthorizationHeaderAspect { /** * 基础鉴权服务 Feign 调用业务 */ @Autowired private OauthFeignBiz oauthFeignBiz; @Pointcut(&#34;execution(* org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter.doFilter(..))&#34;) public void securityOauth2DoFilter() { } @Pointcut(&#34;execution(* org.springframework.security.web.access.intercept.FilterSecurityInterceptor.doFilter(..))&#34;) public void securitySecurityInterceptor2DoFilter() { } @Around(&#34;securityOauth2DoFilter()&#34;) public void enhanceSecurityOauth2DoFilter(ProceedingJoinPoint joinPoint) throws Throwable { Object[] args = joinPoint.getArgs(); if (args == null || args.length != 3 || !(args[0] instanceof HttpServletRequest &amp;&amp; args[1] instanceof javax.servlet.ServletResponse &amp;&amp; args[2] instanceof FilterChain)) { joinPoint.proceed(); return; } HttpServletRequest request = (HttpServletRequest) args[0]; String accessToken = request.getHeader(&#34;Authorization&#34;); if (StringUtils.isNotBlank(request.getParameter(&#34;sceneId&#34;)) &amp;&amp; StringUtils.isNotBlank(request.getParameter(&#34;sceneType&#34;))) { // 这里我们可以根据业务场景确定走哪种鉴权方式 SecurityUtils.setBaseAuth(true); } else { SecurityUtils.setBaseAuth(false); } if (SecurityUtils.isBaseAuth()) { Response&lt;CheckTokenResponse&gt; checkTokenResponse = oauthFeignBiz.checkToken(accessToken); if (checkTokenResponse.getCode() == 0) { SecurityUtils.setBaseAuth((true)); ((FilterChain) args[2]).doFilter((ServletRequest) args[0], (ServletResponse) args[1]); } else { throw new Exception(&#34;鉴权失败&#34;); } } else { // 让原 Filter 的逻辑继续执行 joinPoint.proceed(); } } @Around(&#34;securitySecurityInterceptor2DoFilter()&#34;) public void enhanceSecuritySecurityInterceptor2DoFilter(ProceedingJoinPoint joinPoint) throws Throwable { Object[] args = joinPoint.getArgs(); if (args == null || args.length != 3 || !(args[0] instanceof HttpServletRequest &amp;&amp; args[1] instanceof javax.servlet.ServletResponse &amp;&amp; args[2] instanceof FilterChain)) { joinPoint.proceed(); return; } if (!SecurityUtils.isBaseOauth()) { joinPoint.proceed(); return; } ((FilterChain) args[2]).doFilter((ServletRequest) args[0], (ServletResponse) args[1]); } }">
+	<meta name="twitter:description" content="背景 当我们使用 Spring 技术栈搭建单体的系统或服务时，若系统涉及到登录鉴权等功能，一般会使用 SpringSecurity 搭配一个 RBAC 的权限模型，很容易实现一套 OAuth2 鉴权、授权的流程。 随着业务扩展，单体的服务作为一个微服务并入一个大的系统之后。我们为保证其他业务能够调用该单体服务，但是又无法让其他系统来使用该服务已有鉴权，从而引入其他微服务都用基础的鉴权服务。根据业务场景的区分，当单体服务内部使用的时候走 SpringSecurity 的鉴权，单体服务外部调用的时候使用基础鉴权服务鉴权。">
 
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "author": {
-    "@type": "Person",
-    "name": "奥力手记",
-    "url": "https://www.orechou.com/"
-  },
-  "dateModified": "2022-06-01T17:00:00Z",
-  "datePublished": "2022-06-01T17:00:00Z",
-  "description": "背景 当我们使用 Spring 技术栈搭建单体的系统或服务时，若系统涉及到登录鉴权等功能，一般会使用 SpringSecurity 搭配一个 RBAC 的权限模型，很容易实现一套 OAuth2 鉴权、授权的流程。 随着业务扩展，单体的服务作为一个微服务并入一个大的系统之后。我们为保证其他业务能够调用该单体服务，但是又无法让其他系统来使用该服务已有鉴权，从而引入其他微服务都用基础的鉴权服务。根据业务场景的区分，当单体服务内部使用的时候走 SpringSecurity 的鉴权，单体服务外部调用的时候使用基础鉴权服务鉴权。\n基础 要根据不同的场景启用或绕过 SpringSecurity。我们可以首先想到能否通过 URL 来区分不同的场景，使用 HttpSecurity 的 permitAll() 和 authenticated() 来让不同路径的接口是否需要走鉴权。除此之外，可以去修改 SpringSecurity 的 Filter ，使用自定义 Filter 或者用动态代理对 Filter 进行增强。\n实现 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 @Aspect @Component @Slf4j public class AuthorizationHeaderAspect { /** * 基础鉴权服务 Feign 调用业务 */ @Autowired private OauthFeignBiz oauthFeignBiz; @Pointcut(\u0026#34;execution(* org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter.doFilter(..))\u0026#34;) public void securityOauth2DoFilter() { } @Pointcut(\u0026#34;execution(* org.springframework.security.web.access.intercept.FilterSecurityInterceptor.doFilter(..))\u0026#34;) public void securitySecurityInterceptor2DoFilter() { } @Around(\u0026#34;securityOauth2DoFilter()\u0026#34;) public void enhanceSecurityOauth2DoFilter(ProceedingJoinPoint joinPoint) throws Throwable { Object[] args = joinPoint.getArgs(); if (args == null || args.length != 3 || !(args[0] instanceof HttpServletRequest \u0026amp;\u0026amp; args[1] instanceof javax.servlet.ServletResponse \u0026amp;\u0026amp; args[2] instanceof FilterChain)) { joinPoint.proceed(); return; } HttpServletRequest request = (HttpServletRequest) args[0]; String accessToken = request.getHeader(\u0026#34;Authorization\u0026#34;); if (StringUtils.isNotBlank(request.getParameter(\u0026#34;sceneId\u0026#34;)) \u0026amp;\u0026amp; StringUtils.isNotBlank(request.getParameter(\u0026#34;sceneType\u0026#34;))) { // 这里我们可以根据业务场景确定走哪种鉴权方式 SecurityUtils.setBaseAuth(true); } else { SecurityUtils.setBaseAuth(false); } if (SecurityUtils.isBaseAuth()) { Response\u0026lt;CheckTokenResponse\u0026gt; checkTokenResponse = oauthFeignBiz.checkToken(accessToken); if (checkTokenResponse.getCode() == 0) { SecurityUtils.setBaseAuth((true)); ((FilterChain) args[2]).doFilter((ServletRequest) args[0], (ServletResponse) args[1]); } else { throw new Exception(\u0026#34;鉴权失败\u0026#34;); } } else { // 让原 Filter 的逻辑继续执行 joinPoint.proceed(); } } @Around(\u0026#34;securitySecurityInterceptor2DoFilter()\u0026#34;) public void enhanceSecuritySecurityInterceptor2DoFilter(ProceedingJoinPoint joinPoint) throws Throwable { Object[] args = joinPoint.getArgs(); if (args == null || args.length != 3 || !(args[0] instanceof HttpServletRequest \u0026amp;\u0026amp; args[1] instanceof javax.servlet.ServletResponse \u0026amp;\u0026amp; args[2] instanceof FilterChain)) { joinPoint.proceed(); return; } if (!SecurityUtils.isBaseOauth()) { joinPoint.proceed(); return; } ((FilterChain) args[2]).doFilter((ServletRequest) args[0], (ServletResponse) args[1]); } } ",
-  "headline": "自定义 Spring Security 鉴权",
-  "image": {
-    "@type": "ImageObject",
-    "url": "https://www.orechou.com/images/logo.png"
-  },
-  "inLanguage": "en",
-  "keywords": "Java, Spring",
-  "mainEntityOfPage": {
-    "@id": "https://www.orechou.com/posts/2022/java_%E8%87%AA%E5%AE%9A%E4%B9%89-spring-security-%E9%89%B4%E6%9D%83/",
-    "@type": "WebPage"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://www.orechou.com/images/logo.png"
-    },
-    "name": "奥力手记"
-  },
-  "url": "https://www.orechou.com/posts/2022/java_%E8%87%AA%E5%AE%9A%E4%B9%89-spring-security-%E9%89%B4%E6%9D%83/",
-  "wordCount": 274
-}
-</script>
-
-
-
-  
-  
-  
-  
-    
-  
-  
-  <link rel="stylesheet" href="/css/styles.b16f83e38b9fcc67ee4a461557786a6efb0ead2843a7b62011a171bd9449a8db2fedcfc3593f64324acbb1e453c9856810f4bf02fc8fd7d7c63ce92afa933706.css" integrity="sha512-sW&#43;D44ufzGfuSkYVV3hqbvsOrShDp7YgEaFxvZRJqNsv7c/DWT9kMkrLseRTyYVoEPS/AvyP19fGPOkq&#43;pM3Bg==" crossorigin="anonymous">
-
-  
-  
-
-  <link rel="icon" type="image/x-icon" href="https://www.orechou.com/images/favicon.ico" />
-<link rel="shortcut icon" type="image/x-icon" href="https://www.orechou.com/images/favicon.ico" />
-
-  
-  
-  
-  
-  
-
-  
+  <link rel="icon" href="/favicon.ico">
+  <link rel="alternate" type="application/rss+xml" title="奥力手记" href="https://www.orechou.com/index.xml">
   <script>
-    (function() {
-      try {
-        
-        var savedTheme = localStorage.getItem('theme');
-        var systemTheme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        var theme = savedTheme || systemTheme;
-
-        
-        if (theme === 'white' || theme === 'classic') {
-          theme = 'light';
-          localStorage.setItem('theme', theme);
-        }
-
-        
-        if (theme && theme !== 'default') {
-          document.documentElement.classList.add('theme-' + theme);
-        }
-      } catch (e) {
-        
-      }
-    })();
+    try {
+      const theme = localStorage.getItem('kami-theme') || localStorage.getItem('theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
   </script>
-
   
-  <script>
-    document.documentElement.dataset.copyLabel = "Copy";
-    document.documentElement.dataset.copiedLabel = "Copied!";
-    document.documentElement.dataset.copyError = "Error";
-    document.documentElement.dataset.searchTitle = "Search";
-    document.documentElement.dataset.searchLoading = "Loading…";
-    document.documentElement.dataset.searchNoResults = "No results found";
-    document.documentElement.dataset.searchError = "Search index failed to load.";
-    document.documentElement.dataset.webmentionsEmpty = "No mentions yet";
-    document.documentElement.dataset.webmentionsAnon = "Mention";
-  </script>
+  
+  
+  
+  <link rel="stylesheet" href="/css/kami-theme.min.afa130b2be7a9eccc2e8cad4145fbd242c285498d659da3150c85d41e95bf515.css" integrity="sha256-r6Ewsr56nszC6MrUFF&#43;9JCwoVJjWWdoxUMhdQelb9RU=">
+  
+  <noscript><style>.header-actions { display: none; }</style></noscript>
 </head>
 
-<body class="max-width mx-auto px3">
-  
-  <div id="reading-progress" class="reading-progress" aria-hidden="true" hidden></div>
-
-  
-  <div class="theme-switcher">
-    
-  </div>
-
-  <div class="content index py4">
-
-    <header id="header">
-  <a href="https://www.orechou.com/" class="h-card" rel="me">
-  
-    <div id="logo" style="background-image: url(https://www.orechou.com/images/logo.png)"></div>
-  
-  <div id="title">
-    <h1 class="p-name">奥力手记</h1>
-  </div>
-  </a>
-  <div id="nav">
-    <ul>
-      <li class="icon">
-        <a href="#" aria-label="Menu"><i class="fas fa-bars fa-2x" aria-hidden="true"></i></a>
-      </li>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true" hidden></div>
+  <header class="site-header">
+  <div class="frame masthead">
+    <div class="site-brand">
       
-        <li><a href="/">Home</a></li>
+      <a class="wordmark site-title" href="/">奥力手记</a>
       
-        <li><a href="/posts">Posts</a></li>
+    </div>
+    <nav class="site-nav" aria-label="主导航">
       
-        <li><a href="/weekly">Weekly</a></li>
+        
+        
+        <a href="/">首页</a>
       
-        <li><a href="/diary">Diary</a></li>
+        
+        
+        <a href="/posts/" aria-current="location">文章</a>
       
-        <li><a href="/neodb">Library</a></li>
+        
+        
+        <a href="/weekly/">周刊</a>
       
-        <li><a href="/paintings">Paintings</a></li>
+        
+        
+        <a href="/diary/">日记</a>
       
-        <li><a href="/about">About</a></li>
+        
+        
+        <a href="/neodb/">书影音</a>
       
-    </ul>
+        
+        
+        <a href="/paintings/">画廊</a>
+      
+    </nav>
+    <div class="header-actions">
+      
+        <button type="button" class="header-button" data-search-open aria-label="搜索" aria-haspopup="dialog" disabled><span class="search-icon" aria-hidden="true"></span><span class="search-button-label">搜索</span></button>
+      
+      <button type="button" class="header-button theme-button" data-theme-toggle aria-label="深色模式" aria-pressed="false" title="深色模式" disabled><span class="theme-icon" aria-hidden="true"></span></button>
+    </div>
   </div>
 </header>
 
-
-
+  <main class="frame main" id="main" tabindex="-1">
     
-<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
-  <header>
-    <h1 class="posttitle p-name" itemprop="name headline">
-      自定义 Spring Security 鉴权
-    </h1>
-    <div class="meta">
+  
+  
+  
+  <article class="article" aria-labelledby="article-title">
+    <header class="article-title">
+      
+        <div class="article-byline">
+          <a href="/posts/">文章归档</a>
+          <span aria-hidden="true">/</span><a href="/categories/tech/">Tech</a>
+        </div>
       
       
+      <h1 id="article-title">自定义 Spring Security 鉴权</h1>
       
       
-      <span class="author p-author" itemprop="author" itemscope itemtype="http://schema.org/Person">
-        <span itemprop="name">
-          奥力手记
-        </span>
-      </span>
-      
-      <div class="postdate">
-        
-        <time class="dt-published" datetime="2022-06-01 17:00:00 &#43;0000 UTC" itemprop="datePublished">2022-06-01</time>
-        
-        
-      </div>
-      
-      
-      <div class="article-read-time">
-        <i class="far fa-clock"></i>
-        
-        3 minute read
-      </div>
-      
-      
-      
-        
-      
-      
-      <div class="article-category">
-          <i class="fas fa-archive"></i>
+        <div class="article-meta">
           
-          
-          <a class="category-link" href="/categories/tech">Tech</a>
-          
-      </div>
-      
-      
-      
-        
-      
-      
-      <div class="article-tag">
-          <i class="fas fa-tag"></i>
-          
-          
-          <a class="tag-link" href="/tags/java" rel="tag">Java</a>
-          
-           ,  
-          <a class="tag-link" href="/tags/spring" rel="tag">Spring</a>
-          
-      </div>
-      
-    </div>
-  </header>
+  <time datetime="2022-06-01">2022-06-01</time>
 
 
-  
-  <div id="toc">
-    <nav id="TableOfContents"></nav>
-  </div>
-  
-  <div class="content e-content" itemprop="articleBody">
-    <h1 id="背景">背景</h1>
+          <span>OreChou</span>
+          <span>约 2 分钟</span>
+          
+          
+          
+          
+        </div>
+      
+    </header>
+    <div class="article-layout">
+      
+      <div class="article-main">
+        
+        <div class="prose" data-article-body data-copy="复制" data-copied="已复制" data-copy-error="复制失败" data-close="关闭"><h1 id="背景">背景</h1>
 <p>当我们使用 Spring 技术栈搭建单体的系统或服务时，若系统涉及到登录鉴权等功能，一般会使用 SpringSecurity 搭配一个 RBAC 的权限模型，很容易实现一套 OAuth2 鉴权、授权的流程。
 随着业务扩展，单体的服务作为一个微服务并入一个大的系统之后。我们为保证其他业务能够调用该单体服务，但是又无法让其他系统来使用该服务已有鉴权，从而引入其他微服务都用基础的鉴权服务。根据业务场景的区分，当单体服务内部使用的时候走 SpringSecurity 的鉴权，单体服务外部调用的时候使用基础鉴权服务鉴权。</p>
 <h1 id="基础">基础</h1>
 <p>要根据不同的场景启用或绕过 SpringSecurity。我们可以首先想到能否通过 URL 来区分不同的场景，使用 <code>HttpSecurity</code> 的 <code>permitAll()</code> 和 <code>authenticated()</code> 来让不同路径的接口是否需要走鉴权。除此之外，可以去修改 SpringSecurity 的 Filter ，使用自定义 Filter 或者用动态代理对 Filter 进行增强。</p>
 <h1 id="实现">实现</h1>
-<div class="highlight"><div style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
-<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">11
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">12
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">14
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">15
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">16
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">17
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">18
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">19
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">20
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">21
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">22
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">23
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">24
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">25
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">26
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">27
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">28
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">29
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">30
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">31
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">32
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">33
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">34
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">35
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">36
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">37
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">38
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">39
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">40
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">41
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">42
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">43
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">44
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">45
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">46
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">47
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">48
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">49
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">50
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">51
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">52
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">53
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">54
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">55
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">56
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">57
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">58
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">59
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">60
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">61
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">62
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">63
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">64
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">65
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">66
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">67
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">68
+<div class="code-block">
+  <div class="code-toolbar">
+    <span class="code-language">Java</span>
+  </div>
+  <div class="code-scroll">
+    <div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
+</span><span class="lnt"> 2
+</span><span class="lnt"> 3
+</span><span class="lnt"> 4
+</span><span class="lnt"> 5
+</span><span class="lnt"> 6
+</span><span class="lnt"> 7
+</span><span class="lnt"> 8
+</span><span class="lnt"> 9
+</span><span class="lnt">10
+</span><span class="lnt">11
+</span><span class="lnt">12
+</span><span class="lnt">13
+</span><span class="lnt">14
+</span><span class="lnt">15
+</span><span class="lnt">16
+</span><span class="lnt">17
+</span><span class="lnt">18
+</span><span class="lnt">19
+</span><span class="lnt">20
+</span><span class="lnt">21
+</span><span class="lnt">22
+</span><span class="lnt">23
+</span><span class="lnt">24
+</span><span class="lnt">25
+</span><span class="lnt">26
+</span><span class="lnt">27
+</span><span class="lnt">28
+</span><span class="lnt">29
+</span><span class="lnt">30
+</span><span class="lnt">31
+</span><span class="lnt">32
+</span><span class="lnt">33
+</span><span class="lnt">34
+</span><span class="lnt">35
+</span><span class="lnt">36
+</span><span class="lnt">37
+</span><span class="lnt">38
+</span><span class="lnt">39
+</span><span class="lnt">40
+</span><span class="lnt">41
+</span><span class="lnt">42
+</span><span class="lnt">43
+</span><span class="lnt">44
+</span><span class="lnt">45
+</span><span class="lnt">46
+</span><span class="lnt">47
+</span><span class="lnt">48
+</span><span class="lnt">49
+</span><span class="lnt">50
+</span><span class="lnt">51
+</span><span class="lnt">52
+</span><span class="lnt">53
+</span><span class="lnt">54
+</span><span class="lnt">55
+</span><span class="lnt">56
+</span><span class="lnt">57
+</span><span class="lnt">58
+</span><span class="lnt">59
+</span><span class="lnt">60
+</span><span class="lnt">61
+</span><span class="lnt">62
+</span><span class="lnt">63
+</span><span class="lnt">64
+</span><span class="lnt">65
+</span><span class="lnt">66
+</span><span class="lnt">67
+</span><span class="lnt">68
 </span></code></pre></td>
-<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>@Aspect
-</span></span><span style="display:flex;"><span>@Component
-</span></span><span style="display:flex;"><span>@Slf4j
-</span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">public</span> <span style="color:#8be9fd;font-style:italic">class</span> <span style="color:#50fa7b">AuthorizationHeaderAspect</span> {
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>    <span style="color:#6272a4">/**
-</span></span></span><span style="display:flex;"><span><span style="color:#6272a4">     * 基础鉴权服务 Feign 调用业务
-</span></span></span><span style="display:flex;"><span><span style="color:#6272a4">     */</span>
-</span></span><span style="display:flex;"><span>    @Autowired
-</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">private</span> OauthFeignBiz oauthFeignBiz;
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>    @Pointcut(<span style="color:#f1fa8c">&#34;execution(* org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter.doFilter(..))&#34;</span>)
-</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">public</span> <span style="color:#8be9fd">void</span> <span style="color:#50fa7b">securityOauth2DoFilter</span>() {
-</span></span><span style="display:flex;"><span>    }
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>    @Pointcut(<span style="color:#f1fa8c">&#34;execution(* org.springframework.security.web.access.intercept.FilterSecurityInterceptor.doFilter(..))&#34;</span>)
-</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">public</span> <span style="color:#8be9fd">void</span> <span style="color:#50fa7b">securitySecurityInterceptor2DoFilter</span>() {
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>    }
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>    @Around(<span style="color:#f1fa8c">&#34;securityOauth2DoFilter()&#34;</span>)
-</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">public</span> <span style="color:#8be9fd">void</span> <span style="color:#50fa7b">enhanceSecurityOauth2DoFilter</span>(ProceedingJoinPoint joinPoint) <span style="color:#8be9fd;font-style:italic">throws</span> Throwable {
-</span></span><span style="display:flex;"><span>        Object<span style="color:#ff79c6">[]</span> args <span style="color:#ff79c6">=</span> joinPoint.<span style="color:#50fa7b">getArgs</span>();
-</span></span><span style="display:flex;"><span>        <span style="color:#ff79c6">if</span> (args <span style="color:#ff79c6">==</span> <span style="color:#ff79c6">null</span> <span style="color:#ff79c6">||</span> args.<span style="color:#50fa7b">length</span> <span style="color:#ff79c6">!=</span> 3 <span style="color:#ff79c6">||</span> <span style="color:#ff79c6">!</span>(args<span style="color:#ff79c6">[</span>0<span style="color:#ff79c6">]</span> <span style="color:#ff79c6">instanceof</span> HttpServletRequest <span style="color:#ff79c6">&amp;&amp;</span> args<span style="color:#ff79c6">[</span>1<span style="color:#ff79c6">]</span> <span style="color:#ff79c6">instanceof</span> javax.<span style="color:#50fa7b">servlet</span>.<span style="color:#50fa7b">ServletResponse</span> <span style="color:#ff79c6">&amp;&amp;</span> args<span style="color:#ff79c6">[</span>2<span style="color:#ff79c6">]</span> <span style="color:#ff79c6">instanceof</span> FilterChain)) {
-</span></span><span style="display:flex;"><span>            joinPoint.<span style="color:#50fa7b">proceed</span>();
-</span></span><span style="display:flex;"><span>            <span style="color:#ff79c6">return</span>;
-</span></span><span style="display:flex;"><span>        }
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>        HttpServletRequest request <span style="color:#ff79c6">=</span> (HttpServletRequest) args<span style="color:#ff79c6">[</span>0<span style="color:#ff79c6">]</span>;
-</span></span><span style="display:flex;"><span>        String accessToken <span style="color:#ff79c6">=</span> request.<span style="color:#50fa7b">getHeader</span>(<span style="color:#f1fa8c">&#34;Authorization&#34;</span>);
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>        <span style="color:#ff79c6">if</span> (StringUtils.<span style="color:#50fa7b">isNotBlank</span>(request.<span style="color:#50fa7b">getParameter</span>(<span style="color:#f1fa8c">&#34;sceneId&#34;</span>)) <span style="color:#ff79c6">&amp;&amp;</span> StringUtils.<span style="color:#50fa7b">isNotBlank</span>(request.<span style="color:#50fa7b">getParameter</span>(<span style="color:#f1fa8c">&#34;sceneType&#34;</span>))) {
-</span></span><span style="display:flex;"><span>            <span style="color:#6272a4">// 这里我们可以根据业务场景确定走哪种鉴权方式</span>
-</span></span><span style="display:flex;"><span>            SecurityUtils.<span style="color:#50fa7b">setBaseAuth</span>(<span style="color:#ff79c6">true</span>);
-</span></span><span style="display:flex;"><span>        } <span style="color:#ff79c6">else</span> {
-</span></span><span style="display:flex;"><span>            SecurityUtils.<span style="color:#50fa7b">setBaseAuth</span>(<span style="color:#ff79c6">false</span>);
-</span></span><span style="display:flex;"><span>        }
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>        <span style="color:#ff79c6">if</span> (SecurityUtils.<span style="color:#50fa7b">isBaseAuth</span>()) {
-</span></span><span style="display:flex;"><span>            Response<span style="color:#ff79c6">&lt;</span>CheckTokenResponse<span style="color:#ff79c6">&gt;</span> checkTokenResponse <span style="color:#ff79c6">=</span> oauthFeignBiz.<span style="color:#50fa7b">checkToken</span>(accessToken);
-</span></span><span style="display:flex;"><span>            <span style="color:#ff79c6">if</span> (checkTokenResponse.<span style="color:#50fa7b">getCode</span>() <span style="color:#ff79c6">==</span> 0) {
-</span></span><span style="display:flex;"><span>                SecurityUtils.<span style="color:#50fa7b">setBaseAuth</span>((<span style="color:#ff79c6">true</span>));
-</span></span><span style="display:flex;"><span>                ((FilterChain) args<span style="color:#ff79c6">[</span>2<span style="color:#ff79c6">]</span>).<span style="color:#50fa7b">doFilter</span>((ServletRequest) args<span style="color:#ff79c6">[</span>0<span style="color:#ff79c6">]</span>, (ServletResponse) args<span style="color:#ff79c6">[</span>1<span style="color:#ff79c6">]</span>);
-</span></span><span style="display:flex;"><span>            } <span style="color:#ff79c6">else</span> {
-</span></span><span style="display:flex;"><span>                <span style="color:#ff79c6">throw</span> <span style="color:#ff79c6">new</span> Exception(<span style="color:#f1fa8c">&#34;鉴权失败&#34;</span>);
-</span></span><span style="display:flex;"><span>            }
-</span></span><span style="display:flex;"><span>        } <span style="color:#ff79c6">else</span> {
-</span></span><span style="display:flex;"><span>            <span style="color:#6272a4">// 让原 Filter 的逻辑继续执行</span>
-</span></span><span style="display:flex;"><span>            joinPoint.<span style="color:#50fa7b">proceed</span>();
-</span></span><span style="display:flex;"><span>        }
-</span></span><span style="display:flex;"><span>    }
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>    @Around(<span style="color:#f1fa8c">&#34;securitySecurityInterceptor2DoFilter()&#34;</span>)
-</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">public</span> <span style="color:#8be9fd">void</span> <span style="color:#50fa7b">enhanceSecuritySecurityInterceptor2DoFilter</span>(ProceedingJoinPoint joinPoint) <span style="color:#8be9fd;font-style:italic">throws</span> Throwable {
-</span></span><span style="display:flex;"><span>        Object<span style="color:#ff79c6">[]</span> args <span style="color:#ff79c6">=</span> joinPoint.<span style="color:#50fa7b">getArgs</span>();
-</span></span><span style="display:flex;"><span>        <span style="color:#ff79c6">if</span> (args <span style="color:#ff79c6">==</span> <span style="color:#ff79c6">null</span> <span style="color:#ff79c6">||</span> args.<span style="color:#50fa7b">length</span> <span style="color:#ff79c6">!=</span> 3 <span style="color:#ff79c6">||</span> <span style="color:#ff79c6">!</span>(args<span style="color:#ff79c6">[</span>0<span style="color:#ff79c6">]</span> <span style="color:#ff79c6">instanceof</span> HttpServletRequest <span style="color:#ff79c6">&amp;&amp;</span> args<span style="color:#ff79c6">[</span>1<span style="color:#ff79c6">]</span> <span style="color:#ff79c6">instanceof</span> javax.<span style="color:#50fa7b">servlet</span>.<span style="color:#50fa7b">ServletResponse</span> <span style="color:#ff79c6">&amp;&amp;</span> args<span style="color:#ff79c6">[</span>2<span style="color:#ff79c6">]</span> <span style="color:#ff79c6">instanceof</span> FilterChain)) {
-</span></span><span style="display:flex;"><span>            joinPoint.<span style="color:#50fa7b">proceed</span>();
-</span></span><span style="display:flex;"><span>            <span style="color:#ff79c6">return</span>;
-</span></span><span style="display:flex;"><span>        }
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>        <span style="color:#ff79c6">if</span> (<span style="color:#ff79c6">!</span>SecurityUtils.<span style="color:#50fa7b">isBaseOauth</span>()) {
-</span></span><span style="display:flex;"><span>            joinPoint.<span style="color:#50fa7b">proceed</span>();
-</span></span><span style="display:flex;"><span>            <span style="color:#ff79c6">return</span>;
-</span></span><span style="display:flex;"><span>        }
-</span></span><span style="display:flex;"><span>        ((FilterChain) args<span style="color:#ff79c6">[</span>2<span style="color:#ff79c6">]</span>).<span style="color:#50fa7b">doFilter</span>((ServletRequest) args<span style="color:#ff79c6">[</span>0<span style="color:#ff79c6">]</span>, (ServletResponse) args<span style="color:#ff79c6">[</span>1<span style="color:#ff79c6">]</span>);
-</span></span><span style="display:flex;"><span>    }
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>}
-</span></span></code></pre></td></tr></table>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-Java" data-lang="Java"><span class="line"><span class="cl"><span class="nd">@Aspect</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nd">@Component</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nd">@Slf4j</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">AuthorizationHeaderAspect</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="cm">/**
+</span></span></span><span class="line"><span class="cl"><span class="cm">     * 基础鉴权服务 Feign 调用业务
+</span></span></span><span class="line"><span class="cl"><span class="cm">     */</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nd">@Autowired</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">OauthFeignBiz</span><span class="w"> </span><span class="n">oauthFeignBiz</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nd">@Pointcut</span><span class="p">(</span><span class="s">&#34;execution(* org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter.doFilter(..))&#34;</span><span class="p">)</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">securityOauth2DoFilter</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nd">@Pointcut</span><span class="p">(</span><span class="s">&#34;execution(* org.springframework.security.web.access.intercept.FilterSecurityInterceptor.doFilter(..))&#34;</span><span class="p">)</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">securitySecurityInterceptor2DoFilter</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nd">@Around</span><span class="p">(</span><span class="s">&#34;securityOauth2DoFilter()&#34;</span><span class="p">)</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">enhanceSecurityOauth2DoFilter</span><span class="p">(</span><span class="n">ProceedingJoinPoint</span><span class="w"> </span><span class="n">joinPoint</span><span class="p">)</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">Throwable</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">Object</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">joinPoint</span><span class="p">.</span><span class="na">getArgs</span><span class="p">();</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">args</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="kc">null</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">args</span><span class="p">.</span><span class="na">length</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">3</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="o">!</span><span class="p">(</span><span class="n">args</span><span class="o">[</span><span class="n">0</span><span class="o">]</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">args</span><span class="o">[</span><span class="n">1</span><span class="o">]</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">javax</span><span class="p">.</span><span class="na">servlet</span><span class="p">.</span><span class="na">ServletResponse</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">args</span><span class="o">[</span><span class="n">2</span><span class="o">]</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">FilterChain</span><span class="p">))</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="n">joinPoint</span><span class="p">.</span><span class="na">proceed</span><span class="p">();</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="k">return</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="n">request</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">HttpServletRequest</span><span class="p">)</span><span class="w"> </span><span class="n">args</span><span class="o">[</span><span class="n">0</span><span class="o">]</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">accessToken</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">request</span><span class="p">.</span><span class="na">getHeader</span><span class="p">(</span><span class="s">&#34;Authorization&#34;</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">StringUtils</span><span class="p">.</span><span class="na">isNotBlank</span><span class="p">(</span><span class="n">request</span><span class="p">.</span><span class="na">getParameter</span><span class="p">(</span><span class="s">&#34;sceneId&#34;</span><span class="p">))</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">StringUtils</span><span class="p">.</span><span class="na">isNotBlank</span><span class="p">(</span><span class="n">request</span><span class="p">.</span><span class="na">getParameter</span><span class="p">(</span><span class="s">&#34;sceneType&#34;</span><span class="p">)))</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="c1">// 这里我们可以根据业务场景确定走哪种鉴权方式</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="n">SecurityUtils</span><span class="p">.</span><span class="na">setBaseAuth</span><span class="p">(</span><span class="kc">true</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="n">SecurityUtils</span><span class="p">.</span><span class="na">setBaseAuth</span><span class="p">(</span><span class="kc">false</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">SecurityUtils</span><span class="p">.</span><span class="na">isBaseAuth</span><span class="p">())</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="n">Response</span><span class="o">&lt;</span><span class="n">CheckTokenResponse</span><span class="o">&gt;</span><span class="w"> </span><span class="n">checkTokenResponse</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">oauthFeignBiz</span><span class="p">.</span><span class="na">checkToken</span><span class="p">(</span><span class="n">accessToken</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">checkTokenResponse</span><span class="p">.</span><span class="na">getCode</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">                </span><span class="n">SecurityUtils</span><span class="p">.</span><span class="na">setBaseAuth</span><span class="p">((</span><span class="kc">true</span><span class="p">));</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">                </span><span class="p">((</span><span class="n">FilterChain</span><span class="p">)</span><span class="w"> </span><span class="n">args</span><span class="o">[</span><span class="n">2</span><span class="o">]</span><span class="p">).</span><span class="na">doFilter</span><span class="p">((</span><span class="n">ServletRequest</span><span class="p">)</span><span class="w"> </span><span class="n">args</span><span class="o">[</span><span class="n">0</span><span class="o">]</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">ServletResponse</span><span class="p">)</span><span class="w"> </span><span class="n">args</span><span class="o">[</span><span class="n">1</span><span class="o">]</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">                </span><span class="k">throw</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Exception</span><span class="p">(</span><span class="s">&#34;鉴权失败&#34;</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="c1">// 让原 Filter 的逻辑继续执行</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="n">joinPoint</span><span class="p">.</span><span class="na">proceed</span><span class="p">();</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nd">@Around</span><span class="p">(</span><span class="s">&#34;securitySecurityInterceptor2DoFilter()&#34;</span><span class="p">)</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">enhanceSecuritySecurityInterceptor2DoFilter</span><span class="p">(</span><span class="n">ProceedingJoinPoint</span><span class="w"> </span><span class="n">joinPoint</span><span class="p">)</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">Throwable</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">Object</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">joinPoint</span><span class="p">.</span><span class="na">getArgs</span><span class="p">();</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">args</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="kc">null</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">args</span><span class="p">.</span><span class="na">length</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">3</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="o">!</span><span class="p">(</span><span class="n">args</span><span class="o">[</span><span class="n">0</span><span class="o">]</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">args</span><span class="o">[</span><span class="n">1</span><span class="o">]</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">javax</span><span class="p">.</span><span class="na">servlet</span><span class="p">.</span><span class="na">ServletResponse</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">args</span><span class="o">[</span><span class="n">2</span><span class="o">]</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">FilterChain</span><span class="p">))</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="n">joinPoint</span><span class="p">.</span><span class="na">proceed</span><span class="p">();</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="k">return</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">SecurityUtils</span><span class="p">.</span><span class="na">isBaseOauth</span><span class="p">())</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="n">joinPoint</span><span class="p">.</span><span class="na">proceed</span><span class="p">();</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">            </span><span class="k">return</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="p">((</span><span class="n">FilterChain</span><span class="p">)</span><span class="w"> </span><span class="n">args</span><span class="o">[</span><span class="n">2</span><span class="o">]</span><span class="p">).</span><span class="na">doFilter</span><span class="p">((</span><span class="n">ServletRequest</span><span class="p">)</span><span class="w"> </span><span class="n">args</span><span class="o">[</span><span class="n">0</span><span class="o">]</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">ServletResponse</span><span class="p">)</span><span class="w"> </span><span class="n">args</span><span class="o">[</span><span class="n">1</span><span class="o">]</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="p">}</span></span></span></code></pre></td></tr></table>
 </div>
 </div>
   </div>
-</article>
-
-<nav class="post-nav">
-  
-  <a class="post-nav-prev" href="https://www.orechou.com/posts/2022/%E7%BD%91%E7%BB%9C%E8%B5%84%E6%BA%90/">
-    <i class="fas fa-chevron-left"></i>
-    【资源】Batcave Resources 第一期
-  </a>
-  
-  
-  <a class="post-nav-next" href="https://www.orechou.com/posts/2022/%E6%89%8B%E6%9C%BA%E5%BA%94%E7%94%A8%E5%AE%89%E8%A3%85--%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/">
-    【生活】手机应用安装 &amp; 使用指南
-    <i class="fas fa-chevron-right"></i>
-  </a>
-  
-</nav>
-
-<section class="related-posts">
-  <h2 class="related-heading">Related</h2>
-  <ul class="related-list"><li class="related-item">
-      <a href="https://www.orechou.com/posts/2023/juc-tools-locksupport/" class="related-link">
-        <span class="related-title">JUC 工具：LockSupport</span>
-        <span class="related-date"><time datetime="2023-06-09 17:00:00 &#43;0000 UTC">2023-06-09</time></span>
-      </a>
-    </li><li class="related-item">
-      <a href="https://www.orechou.com/posts/2023/bcrypt-%E5%8A%A0%E5%AF%86%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3/" class="related-link">
-        <span class="related-title">Bcrypt 加密算法详解</span>
-        <span class="related-date"><time datetime="2023-02-12 18:00:00 &#43;0000 UTC">2023-02-12</time></span>
-      </a>
-    </li><li class="related-item">
-      <a href="https://www.orechou.com/posts/2023/%E5%85%B3%E4%BA%8E-priorityordered-%E5%92%8C-ordered-%E7%9A%84%E4%BD%BF%E7%94%A8/" class="related-link">
-        <span class="related-title">关于 PriorityOrdered 和 Ordered 的使用</span>
-        <span class="related-date"><time datetime="2023-02-09 23:00:00 &#43;0000 UTC">2023-02-09</time></span>
-      </a>
-    </li></ul>
-</section>
-
-
-
-
-
-
-
-
-  
-    
-  
-
-
-
-
-  
-
-
-
-
-
-
-
-    <footer id="footer">
-  <div class="footer-left">
-    Copyright  &copy; 2026  奥力手记 
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-         
-        <li><a href="/">Home</a></li>
-         
-        <li><a href="/posts">Posts</a></li>
-         
-        <li><a href="/weekly">Weekly</a></li>
-         
-        <li><a href="/diary">Diary</a></li>
-         
-        <li><a href="/neodb">Library</a></li>
-         
-        <li><a href="/paintings">Paintings</a></li>
-         
-        <li><a href="/about">About</a></li>
+</div>
+</div>
         
-      </ul>
-    </nav>
-  </div>
+          <ul class="article-tags" aria-label="标签"><li><a href="/tags/java/" rel="tag">#Java</a></li><li><a href="/tags/spring/" rel="tag">#Spring</a></li></ul>
+        
+        
+          <nav class="article-neighbours" aria-label="相邻文章">
+            <a rel="prev" href="/posts/2022/%E7%BD%91%E7%BB%9C%E8%B5%84%E6%BA%90/"><span>← 上一篇</span>【资源】Batcave Resources 第一期</a>
+            <a rel="next" href="/posts/2022/%E6%89%8B%E6%9C%BA%E5%BA%94%E7%94%A8%E5%AE%89%E8%A3%85--%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/"><span>下一篇 →</span>【生活】手机应用安装 &amp; 使用指南</a>
+          </nav>
+        
+        
+  
+  
+  
+  
+    <section class="related" aria-labelledby="related-title">
+      <div class="section-header"><h2 id="related-title">相关文章</h2></div>
+      <ul class="entries"><li>
+  <a class="entry" href="/posts/2023/juc-tools-locksupport/">
+    
+  <time datetime="2023-06-09">2023-06-09</time>
+
+
+    <span class="entry-title">JUC 工具：LockSupport</span>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
+</li>
+<li>
+  <a class="entry" href="/posts/2023/bcrypt-%E5%8A%A0%E5%AF%86%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3/">
+    
+  <time datetime="2023-02-12">2023-02-12</time>
+
+
+    <span class="entry-title">Bcrypt 加密算法详解</span>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
+</li>
+<li>
+  <a class="entry" href="/posts/2023/%E5%85%B3%E4%BA%8E-priorityordered-%E5%92%8C-ordered-%E7%9A%84%E4%BD%BF%E7%94%A8/">
+    
+  <time datetime="2023-02-09">2023-02-09</time>
+
+
+    <span class="entry-title">关于 PriorityOrdered 和 Ordered 的使用</span>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
+</li>
+</ul>
+    </section>
+  
+
+
+      </div>
+    </div>
+  </article>
+
+  </main>
+  <footer class="frame site-footer">
+  <a class="footer-title site-title" href="/">奥力手记</a>
+  <small>© 2026 OreChou</small>
+  <nav aria-label="页脚链接">
+    <a href="https://orechou.com/">个人主页 <span aria-hidden="true">↗</span></a>
+    
+      <a href="https://github.com/orechou">GitHub <span aria-hidden="true">↗</span></a>
+    
+      
+    
+      
+    
+    <a href="/index.xml">RSS</a>
+    
+      
+        <details class="footer-music">
+          <summary>音乐</summary>
+          <ul><li><span>生活在别处的你 · 毛不易/中岛美嘉</span><audio controls preload="none" src="/music/another-me.mp3" aria-label="生活在别处的你"></audio></li></ul>
+        </details>
+      
+    
+  </nav>
 </footer>
 
-
+  <dialog class="search-dialog" aria-label="搜索" data-search data-index="/searchindex.json" data-empty="没有找到相关文章。" data-error="搜索索引加载失败。">
+  <div class="search-heading">
+    <label class="search-field" for="search-query">
+      <span class="search-icon" aria-hidden="true"></span>
+      <input id="search-query" type="search" aria-label="搜索" placeholder="搜索标题或正文…" autocomplete="off" autofocus>
+    </label>
+    <form method="dialog">
+      <button type="submit" class="search-close" aria-label="关闭"><kbd aria-hidden="true">Esc</kbd></button>
+    </form>
   </div>
-
-  
-
-
-<script>window.musicData = [{"artist":"毛不易/中岛美嘉","cover":"/images/music/another-me.jpg","src":"/music/another-me.mp3","title":"生活在别处的你"}];</script>
-<audio id="music-player-audio" style="display:none"></audio>
-<script src="/js/music-player.8dfee7676a1480e0b5e02a15d3e6071d5c63c1e6ccb05de288c2b4b52aeb947c0ae6ddb71c803a2dbc57bb162bf18392f0cfa1ef1c332936c5c9ca30d6d2c13b.js" integrity="sha512-jf7nZ2oUgOC14CoV0&#43;YHHVxjwebMsF3iiMK0tSrrlHwK5t23HIA6LbxXuxYr8YOS8M&#43;h7xwzKTbFycow1tLBOw==" crossorigin="anonymous" defer></script>
-
-
-
-
-  
-
-<div class="search-modal" id="search-modal" hidden aria-hidden="true" data-index-url="/searchindex.json">
-  <div class="search-modal-overlay" data-search-close></div>
-  <div class="search-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
-    <span id="search-modal-title" class="sr-only">Search</span>
-    <div class="search-modal-header">
-      <i class="fas fa-search search-modal-icon" aria-hidden="true"></i>
-      <input
-        type="search"
-        class="search-modal-input"
-        id="search-modal-input"
-        autocomplete="off"
-        autocapitalize="off"
-        autocorrect="off"
-        spellcheck="false"
-        placeholder="Search posts…"
-        aria-label="Search"
-        role="combobox"
-        aria-expanded="true"
-        aria-controls="search-modal-results"
-        aria-autocomplete="list"
-      >
-      <kbd class="search-modal-esc" data-search-close>ESC</kbd>
-    </div>
-    <div class="search-modal-body">
-      <ul class="search-modal-results" id="search-modal-results" role="listbox" aria-label="Search"></ul>
-      <div class="search-modal-status" id="search-modal-status" role="status" aria-live="polite"></div>
-    </div>
-    <div class="search-modal-footer">
-      <span class="search-modal-hint"><kbd>&#8593;</kbd><kbd>&#8595;</kbd> navigate</span>
-      <span class="search-modal-hint"><kbd>&#8629;</kbd> open</span>
-      <span class="search-modal-hint"><kbd>esc</kbd> close</span>
-    </div>
+  <div class="search-body">
+    <p class="search-status" role="status"></p>
+    <ul class="search-results"></ul>
   </div>
-</div>
-
-
-
-  <script src="/js/common.40c732ca995a53961183fd69ede8829f49ce6a6c8badaf4b1060c58d10ed4cfad4e5b1dc1a43e98d6f01e9174d96176b4705ce1fe4f4e232fa1220017d71fb38.js" integrity="sha512-QMcyyplaU5YRg/1p7eiCn0nOamyLra9LEGDFjRDtTPrU5bHcGkPpjW8B6RdNlhdrRwXOH&#43;T04jL6EiABfXH7OA==" crossorigin="anonymous" defer></script>
-
-  <script src="/js/spa-router.03b8597931cd0e6d4e395651499d5910e423e0c708fc1a34d10e1e79e77fccfaf61c1b9f90edef16a6ed10a8f1326f482c65c8b2ce7d673a39be03260253bf42.js" integrity="sha512-A7hZeTHNDm1OOVZRSZ1ZEOQj4McI/Bo00Q4eeed/zPr2HBufkO3vFqbtEKjxMm9ILGXIss59Zzo5vgMmAlO/Qg==" crossorigin="anonymous" defer></script>
-
-  <script src="/js/code-copy.96d7d11c59f8d6f59359bda77ef8cc404a7f10a3a11ddaefe26ed3484e61f3671391cc1661eb9f33cd40ef8f066b79321c3d54f13327b9c88dd8d465348f8bbf.js" integrity="sha512-ltfRHFn41vWTWb2nfvjMQEp/EKOhHdrv4m7TSE5h82cTkcwWYeufM81A748Ga3kyHD1U8TMnuciN2NRlNI&#43;Lvw==" crossorigin="anonymous" defer></script>
-
-  <script src="/js/main.97869f69e9e01fc10f29110a65133ed002d32b7637ec1de997a8a4fdbb8020f4f6626012d86fc4b72b802dac445ff33f03df797e7877e728892e29330ed06340.js" integrity="sha512-l4afaengH8EPKREKZRM&#43;0ALTK3Y37B3pl6ik/buAIPT2YmAS2G/EtyuALaxEX/M/A995fnh35yiJLikzDtBjQA==" crossorigin="anonymous" defer></script>
-
-  <script src="/js/reading-progress.e2ccd9f870ae689c9be16a5a567df2cb2a885c43064c773d82f6dcdb6229b72aa4ef375b5374b6ed526393ddfbe28f34d5f6c4026ed730e02ac9f54fbb2caea8.js" integrity="sha512-4szZ&#43;HCuaJyb4WpaVn3yyyqIXEMGTHc9gvbc22Iptyqk7zdbU3S27VJjk9374o801fbEAm7XMOAqyfVPuyyuqA==" crossorigin="anonymous" defer></script>
+</dialog>
 
   
-  <script src=/lib/fuse/fuse.basic.min.js defer></script>
-  <script src="/js/search.4ece7f32e0c97ee0631d11686863f9639bd2e672b514928e21c367d2de1b1dd9231231525033691679a6b45c89ab1b80b5c06603c448a1a6e13993843c73d8ce.js" integrity="sha512-Ts5/MuDJfuBjHRFoaGP5Y5vS5nK1FJKOIcNn0t4bHdkjEjFSUDNpFnmmtFyJqxuAtcBmA8RIoabhOZOEPHPYzg==" crossorigin="anonymous" defer></script>
+<script src="/js/kami.min.5e7686dbd4b9c6d29c09d3d78571fee61af557918be7263a08bbac9dd229ca29.js" integrity="sha256-XnaG29S5xtKcCdPXhXH&#43;5hr1V5GL5yY6CLusndIpyik=" defer></script>
 
-  
-  
 </body>
 </html>

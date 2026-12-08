@@ -1,247 +1,130 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-  
-  <link rel="stylesheet" href=/lib/font-awesome/css/all.min.css>
-
-  
-  <link rel="preload" href="/lib/font-awesome/webfonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/lib/font-awesome/webfonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/lib/font-awesome/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/lib/JetBrainsMono/web/woff2/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-
-  
-  
-
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title> 七日书 Vol.2 | 奥力手记</title>
-  <link rel = 'canonical' href = 'https://www.orechou.com/weekly/the-sennight-vol-002/'>
-  <meta name="description" content="所有的文字，致来客，也致十年后的自己.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="all,follow">
-  <meta name="googlebot" content="index,follow,snippet,archive">
   
-<meta property="og:title" content="七日书 Vol.2">
-<meta property="og:description" content=" 周刊第二期就鸽了一周。hhh。照片拍摄于嘉美公园，右边是蔡家大桥。
-洞见 - Insights ChatGPT &amp; Codex 合并 上周四 OpenAI 家的桌面版 ChatGPT 和 Codex 两个 app 合并了，先前是手机端的 ChatGPT 放入了 Codex，现在桌面版的也合并了。现在老桌面 ChatGPT 应用更新之后显示叫 ChatGPT Classic，而 Codex 更新之后直接就叫 ChatGPT 了。
-这两个入口的合并对于 OpenAI 企业和用户都是好事。对于企业来说品牌统一回 ChatGPT，可以利用回 ChatGPT 的传播广泛度吸引到那些只知道 ChatGPT 用户接触、使用 Coding Agent 的功能。对于用户来说，少了一个入口，就是简化了操作。而且在现在 Chat 应用泛滥的 2026 年，老 ChatGPT 应用确实是比较鸡肋了。
-Musk 的开源 这周，Musk 前后分别宣布开源 X（也就是之前的 twitter），以及 Grok build 的源代码。前者应该是之前一直作出的承诺？后者则是对 Grok 拉取用户代码舆论的应对。
-先前 SpaceX 花 600 亿收购 Cursor，当时觉得 Musk 买亏了，现在觉得 Musk 真是厉害。因为 Coding Agent 就是现在 AI 应用的最通用场景，而 Cursor 应该是最早的 Coding Agent 产品，积累了很多的用户使用数据。其实挺希望 Grok 能做好，让我们在 OpenAI、Anthropic 之外还能有比较好的选择。
-">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://www.orechou.com/weekly/the-sennight-vol-002/">
-<meta property="og:site_name" content="奥力手记"><meta property="article:tag" content="Weekly"><meta property="article:published_time" content="2026-07-19T17:00:00&#43;08:00"><meta property="article:modified_time" content="2026-07-19T17:00:00&#43;08:00">
-
+  <title>七日书 Vol.2 · 奥力手记</title>
+  
+  <meta name="description" content="周刊第二期就鸽了一周。hhh。照片拍摄于嘉美公园，右边是蔡家大桥。
+洞见 - Insights ChatGPT &amp; Codex 合并 上周四 OpenAI 家的桌面版 ChatGPT 和 Codex 两个 app 合并了，先前是手机端的 ChatGPT 放入了 Codex，现在桌面版的也合并了。现在老桌面 …">
+  
+  
+  <link rel="canonical" href="https://www.orechou.com/weekly/the-sennight-vol-002/">
+  <meta property="og:site_name" content="奥力手记">
+  <meta property="og:title" content="七日书 Vol.2">
+  <meta property="og:url" content="https://www.orechou.com/weekly/the-sennight-vol-002/">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="周刊第二期就鸽了一周。hhh。照片拍摄于嘉美公园，右边是蔡家大桥。
+洞见 - Insights ChatGPT &amp; Codex 合并 上周四 OpenAI 家的桌面版 ChatGPT 和 Codex 两个 app 合并了，先前是手机端的 ChatGPT 放入了 Codex，现在桌面版的也合并了。现在老桌面 …">
+  
+    <meta property="og:image" content="https://www.orechou.com/images/og-default.png">
+  
   
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="七日书 Vol.2">
 	<meta name="twitter:description" content="周刊第二期就鸽了一周。hhh。照片拍摄于嘉美公园，右边是蔡家大桥。
-洞见 - Insights ChatGPT &amp; Codex 合并 上周四 OpenAI 家的桌面版 ChatGPT 和 Codex 两个 app 合并了，先前是手机端的 ChatGPT 放入了 Codex，现在桌面版的也合并了。现在老桌面 ChatGPT 应用更新之后显示叫 ChatGPT Classic，而 Codex 更新之后直接就叫 ChatGPT 了。
-这两个入口的合并对于 OpenAI 企业和用户都是好事。对于企业来说品牌统一回 ChatGPT，可以利用回 ChatGPT 的传播广泛度吸引到那些只知道 ChatGPT 用户接触、使用 Coding Agent 的功能。对于用户来说，少了一个入口，就是简化了操作。而且在现在 Chat 应用泛滥的 2026 年，老 ChatGPT 应用确实是比较鸡肋了。
-Musk 的开源 这周，Musk 前后分别宣布开源 X（也就是之前的 twitter），以及 Grok build 的源代码。前者应该是之前一直作出的承诺？后者则是对 Grok 拉取用户代码舆论的应对。
-先前 SpaceX 花 600 亿收购 Cursor，当时觉得 Musk 买亏了，现在觉得 Musk 真是厉害。因为 Coding Agent 就是现在 AI 应用的最通用场景，而 Cursor 应该是最早的 Coding Agent 产品，积累了很多的用户使用数据。其实挺希望 Grok 能做好，让我们在 OpenAI、Anthropic 之外还能有比较好的选择。">
+洞见 - Insights ChatGPT &amp; Codex 合并 上周四 OpenAI 家的桌面版 ChatGPT 和 Codex 两个 app 合并了，先前是手机端的 ChatGPT 放入了 Codex，现在桌面版的也合并了。现在老桌面 ChatGPT 应用更新之后显示叫 ChatGPT Classic，而 Codex 更新之后直接就叫 ChatGPT 了。">
 
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "author": {
-    "@type": "Person",
-    "name": "奥力手记",
-    "url": "https://www.orechou.com/"
-  },
-  "dateModified": "2026-07-19T17:00:00+08:00",
-  "datePublished": "2026-07-19T17:00:00+08:00",
-  "description": " 周刊第二期就鸽了一周。hhh。照片拍摄于嘉美公园，右边是蔡家大桥。\n洞见 - Insights ChatGPT \u0026amp; Codex 合并 上周四 OpenAI 家的桌面版 ChatGPT 和 Codex 两个 app 合并了，先前是手机端的 ChatGPT 放入了 Codex，现在桌面版的也合并了。现在老桌面 ChatGPT 应用更新之后显示叫 ChatGPT Classic，而 Codex 更新之后直接就叫 ChatGPT 了。\n这两个入口的合并对于 OpenAI 企业和用户都是好事。对于企业来说品牌统一回 ChatGPT，可以利用回 ChatGPT 的传播广泛度吸引到那些只知道 ChatGPT 用户接触、使用 Coding Agent 的功能。对于用户来说，少了一个入口，就是简化了操作。而且在现在 Chat 应用泛滥的 2026 年，老 ChatGPT 应用确实是比较鸡肋了。\nMusk 的开源 这周，Musk 前后分别宣布开源 X（也就是之前的 twitter），以及 Grok build 的源代码。前者应该是之前一直作出的承诺？后者则是对 Grok 拉取用户代码舆论的应对。\n先前 SpaceX 花 600 亿收购 Cursor，当时觉得 Musk 买亏了，现在觉得 Musk 真是厉害。因为 Coding Agent 就是现在 AI 应用的最通用场景，而 Cursor 应该是最早的 Coding Agent 产品，积累了很多的用户使用数据。其实挺希望 Grok 能做好，让我们在 OpenAI、Anthropic 之外还能有比较好的选择。\n",
-  "headline": "七日书 Vol.2",
-  "image": {
-    "@type": "ImageObject",
-    "url": "https://www.orechou.com/images/logo.png"
-  },
-  "inLanguage": "en",
-  "keywords": "weekly",
-  "mainEntityOfPage": {
-    "@id": "https://www.orechou.com/weekly/the-sennight-vol-002/",
-    "@type": "WebPage"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://www.orechou.com/images/logo.png"
-    },
-    "name": "奥力手记"
-  },
-  "url": "https://www.orechou.com/weekly/the-sennight-vol-002/",
-  "wordCount": 152
-}
-</script>
-
-
-
-  
-  
-  
-  
-    
-  
-  
-  <link rel="stylesheet" href="/css/styles.b16f83e38b9fcc67ee4a461557786a6efb0ead2843a7b62011a171bd9449a8db2fedcfc3593f64324acbb1e453c9856810f4bf02fc8fd7d7c63ce92afa933706.css" integrity="sha512-sW&#43;D44ufzGfuSkYVV3hqbvsOrShDp7YgEaFxvZRJqNsv7c/DWT9kMkrLseRTyYVoEPS/AvyP19fGPOkq&#43;pM3Bg==" crossorigin="anonymous">
-
-  
-  
-
-  <link rel="icon" type="image/x-icon" href="https://www.orechou.com/images/favicon.ico" />
-<link rel="shortcut icon" type="image/x-icon" href="https://www.orechou.com/images/favicon.ico" />
-
-  
-  
-  
-  
-  
-
-  
+  <link rel="icon" href="/favicon.ico">
+  <link rel="alternate" type="application/rss+xml" title="奥力手记" href="https://www.orechou.com/index.xml">
   <script>
-    (function() {
-      try {
-        
-        var savedTheme = localStorage.getItem('theme');
-        var systemTheme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        var theme = savedTheme || systemTheme;
-
-        
-        if (theme === 'white' || theme === 'classic') {
-          theme = 'light';
-          localStorage.setItem('theme', theme);
-        }
-
-        
-        if (theme && theme !== 'default') {
-          document.documentElement.classList.add('theme-' + theme);
-        }
-      } catch (e) {
-        
-      }
-    })();
+    try {
+      const theme = localStorage.getItem('kami-theme') || localStorage.getItem('theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
   </script>
-
   
-  <script>
-    document.documentElement.dataset.copyLabel = "Copy";
-    document.documentElement.dataset.copiedLabel = "Copied!";
-    document.documentElement.dataset.copyError = "Error";
-    document.documentElement.dataset.searchTitle = "Search";
-    document.documentElement.dataset.searchLoading = "Loading…";
-    document.documentElement.dataset.searchNoResults = "No results found";
-    document.documentElement.dataset.searchError = "Search index failed to load.";
-    document.documentElement.dataset.webmentionsEmpty = "No mentions yet";
-    document.documentElement.dataset.webmentionsAnon = "Mention";
-  </script>
+  
+  
+  
+  <link rel="stylesheet" href="/css/kami-theme.min.afa130b2be7a9eccc2e8cad4145fbd242c285498d659da3150c85d41e95bf515.css" integrity="sha256-r6Ewsr56nszC6MrUFF&#43;9JCwoVJjWWdoxUMhdQelb9RU=">
+  
+  <noscript><style>.header-actions { display: none; }</style></noscript>
 </head>
 
-<body class="max-width mx-auto px3">
-  
-  <div id="reading-progress" class="reading-progress" aria-hidden="true" hidden></div>
-
-  
-  <div class="theme-switcher">
-    
-  </div>
-
-  <div class="content index py4">
-
-    <header id="header">
-  <a href="https://www.orechou.com/" class="h-card" rel="me">
-  
-    <div id="logo" style="background-image: url(https://www.orechou.com/images/logo.png)"></div>
-  
-  <div id="title">
-    <h1 class="p-name">奥力手记</h1>
-  </div>
-  </a>
-  <div id="nav">
-    <ul>
-      <li class="icon">
-        <a href="#" aria-label="Menu"><i class="fas fa-bars fa-2x" aria-hidden="true"></i></a>
-      </li>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true" hidden></div>
+  <header class="site-header">
+  <div class="frame masthead">
+    <div class="site-brand">
       
-        <li><a href="/">Home</a></li>
+      <a class="wordmark site-title" href="/">奥力手记</a>
       
-        <li><a href="/posts">Posts</a></li>
+    </div>
+    <nav class="site-nav" aria-label="主导航">
       
-        <li><a href="/weekly">Weekly</a></li>
+        
+        
+        <a href="/">首页</a>
       
-        <li><a href="/diary">Diary</a></li>
+        
+        
+        <a href="/posts/">文章</a>
       
-        <li><a href="/neodb">Library</a></li>
+        
+        
+        <a href="/weekly/" aria-current="location">周刊</a>
       
-        <li><a href="/paintings">Paintings</a></li>
+        
+        
+        <a href="/diary/">日记</a>
       
-        <li><a href="/about">About</a></li>
+        
+        
+        <a href="/neodb/">书影音</a>
       
-    </ul>
+        
+        
+        <a href="/paintings/">画廊</a>
+      
+    </nav>
+    <div class="header-actions">
+      
+        <button type="button" class="header-button" data-search-open aria-label="搜索" aria-haspopup="dialog" disabled><span class="search-icon" aria-hidden="true"></span><span class="search-button-label">搜索</span></button>
+      
+      <button type="button" class="header-button theme-button" data-theme-toggle aria-label="深色模式" aria-pressed="false" title="深色模式" disabled><span class="theme-icon" aria-hidden="true"></span></button>
+    </div>
   </div>
 </header>
 
-
-
+  <main class="frame main" id="main" tabindex="-1">
     
-<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
-  <header>
-    <h1 class="posttitle p-name" itemprop="name headline">
-      七日书 Vol.2
-    </h1>
-    <div class="meta">
-      
-      
-      
-      
-      <span class="author p-author" itemprop="author" itemscope itemtype="http://schema.org/Person">
-        <span itemprop="name">
-          奥力手记
-        </span>
-      </span>
-      
-      <div class="postdate">
-        
-        <time class="dt-published" datetime="2026-07-19 17:00:00 &#43;0800 &#43;0800" itemprop="datePublished">2026-07-19</time>
-        
-        <span class="weekly-issue-badge">#002</span>
-        
-        
-      </div>
-      
-      
-      <div class="article-read-time">
-        <i class="far fa-clock"></i>
-        
-        11 minute read
-      </div>
-      
-      
-      
-      
-      
-      
-        
-      
-      
-      <div class="article-tag">
-          <i class="fas fa-tag"></i>
-          
-          
-          <a class="tag-link" href="/tags/weekly" rel="tag">weekly</a>
-          
-      </div>
-      
-    </div>
-  </header>
-
-
   
-  <div id="toc">
-    <nav id="TableOfContents">
+  
+  
+  <article class="article" aria-labelledby="article-title">
+    <header class="article-title">
+      
+        <div class="article-byline">
+          <a href="/weekly/">七日书</a>
+          
+        </div>
+      
+      
+      <h1 id="article-title">七日书 Vol.2</h1>
+      
+      
+        <div class="article-meta">
+          
+  <time datetime="2026-07-19">2026-07-19</time>
+
+
+          <span>OreChou</span>
+          <span>约 5 分钟</span>
+          <span>第 2 期</span>
+          
+          
+          
+        </div>
+      
+    </header>
+    <div class="article-layout">
+      
+        <details class="toc">
+          <summary>本文目录</summary>
+          <nav id="TableOfContents">
   <ul>
     <li><a href="#洞见---insights">洞见 - Insights</a>
       <ul>
@@ -263,12 +146,18 @@ Musk 的开源 这周，Musk 前后分别宣布开源 X（也就是之前的 twi
     </li>
   </ul>
 </nav>
-  </div>
-  
-  <div class="content e-content" itemprop="articleBody">
-    <p><figure class="content-figure">
-  <img src="https://orechou.oss-cn-shenzhen.aliyuncs.com/images/the-sennight-vol-002-cover.jpg" alt="" loading="lazy" decoding="async" /></figure>
-</p>
+        </details>
+      
+      <div class="article-main">
+        
+        <div class="prose" data-article-body data-copy="复制" data-copied="已复制" data-copy-error="复制失败" data-close="关闭">
+
+
+  <figure class="content-figure">
+    <a href="https://orechou.oss-cn-shenzhen.aliyuncs.com/images/the-sennight-vol-002-cover.jpg" data-lightbox><img src="https://orechou.oss-cn-shenzhen.aliyuncs.com/images/the-sennight-vol-002-cover.jpg" alt="" loading="lazy" decoding="async"></a>
+    
+  </figure>
+
 <p>周刊第二期就鸽了一周。hhh。照片拍摄于嘉美公园，右边是蔡家大桥。</p>
 <h2 id="洞见---insights">洞见 - Insights</h2>
 <h3 id="chatgpt--codex-合并">ChatGPT &amp; Codex 合并</h3>
@@ -283,9 +172,14 @@ Musk 的开源 这周，Musk 前后分别宣布开源 X（也就是之前的 twi
 <h2 id="器物---artifacts">器物 - Artifacts</h2>
 <h3 id="sid-meiers-civilization-vii">Sid Meier&rsquo;s Civilization VII</h3>
 <p>最近玩上了《文明7》。两个周末，22 小时，完成了一局军事胜利。一如既往，文明开一局，下一回合就到第二天了。</p>
-<p><figure class="content-figure">
-  <img src="https://orechou.oss-cn-shenzhen.aliyuncs.com/images/civilization_VII_1.jpg" alt="" loading="lazy" decoding="async" /></figure>
-</p>
+
+
+
+  <figure class="content-figure">
+    <a href="https://orechou.oss-cn-shenzhen.aliyuncs.com/images/civilization_VII_1.jpg" data-lightbox><img src="https://orechou.oss-cn-shenzhen.aliyuncs.com/images/civilization_VII_1.jpg" alt="" loading="lazy" decoding="async"></a>
+    
+  </figure>
+
 <p>玩下来，我感觉很明显《文明7》是要比《文明6》好玩的。我有几个主观感受：</p>
 <ol>
 <li>定居点有城市和城镇的区别，城镇作为城市的附属，城镇可以花钱转换成城市。这大大降低了后期游戏后勤的操作琐事。在《文明6》后期的每个回合里面二三十座城，每个城市都要去点，这受得了么？</li>
@@ -297,9 +191,14 @@ Musk 的开源 这周，Musk 前后分别宣布开源 X（也就是之前的 twi
 <p>我印象中最早看的球是中超，第一次看的世界杯是 06 年。从那以后基本每届世界杯都看过。虽然不是每场，但基本重要的比赛都看了，要么看的直播、要么看的回放。我还记得 06 年梅西在世界杯初登场时，解说的那句“小将梅西”。</p>
 <p>2022 年卡塔尔世界杯 Messi 率队夺冠。他拿到了世界杯冠军这个最后的荣誉拼图，成为了全满贯的足球运动员（他获得了所有能够参加的赛事的所有冠军，甚至两次获得代表体育最高荣誉的劳伦斯奖），成为了 Goat（Greatest Of All Time）。</p>
 <p>虽然 Goat 这个称号，在当时可能还会有些争议，因为存在世界杯三冠的球王贝利。但是这届世界杯之后，Goat 基本没有任何争议了。只要了解足球基本知识，看过一些比赛，基本都会认可这个结论。这里放一个梅西在本场杯赛的数据图，可以看出他一个人顶一支球队的攻击线，数据是多么的炸裂。然而这是已经离开了五大联赛，在美职联养老的 39 岁的 Messi。</p>
-<p><figure class="content-figure">
-  <img src="https://orechou.oss-cn-shenzhen.aliyuncs.com/images/lionel_messi_in_world_cup.jpeg" alt="" loading="lazy" decoding="async" /></figure>
-</p>
+
+
+
+  <figure class="content-figure">
+    <a href="https://orechou.oss-cn-shenzhen.aliyuncs.com/images/lionel_messi_in_world_cup.jpeg" data-lightbox><img src="https://orechou.oss-cn-shenzhen.aliyuncs.com/images/lionel_messi_in_world_cup.jpeg" alt="" loading="lazy" decoding="async"></a>
+    
+  </figure>
+
 <p>这届杯赛之后，他已经不是球王，是球神。他就是这个运动的本身，代表着最纯粹的足球。</p>
 <p>另外。谈谈 Messi 和 C 罗。他俩的竞争是过去，以及现在一直被人们提及的话题。之前说他俩是绝代双骄。我的看法是在 18 年之前，他们确实是在某种程度上的绝代双骄，但其背后是巴塞罗那和皇家马德里的竞争。两位运动员离开了各自职业生涯最重要的俱乐部之后，两个球员的价值才真正的被外界看到。而我们看到的是 Messi 成为足球之神的颠沛流离，以及 C 罗成为极致利己的足球偏执狂。</p>
 <h3 id="梦境">梦境</h3>
@@ -309,146 +208,85 @@ Musk 的开源 这周，Musk 前后分别宣布开源 X（也就是之前的 twi
 <p>随后我躲进了一个官方机构，原来我是一个侦探，开始协助官方做调查。在调查的过程中，我无意间发现了机构里面被安置了监听器。我通过监听器发现了一个组织，并与其取得联系，随后约定了见面地点。在一个夜晚，画面中心是一个点着火的汽油桶，四周围着一群持有武器装备的人。这就是约见的地点。经过交谈知道了他们不是暴乱组织，而是自由组织。而他们的目的就是进入航空基地坐上宇宙航班，离开这个国度，获得自由。而我因为有官方背书，是一个比较好的飞船潜入对象，于是交给我的任务就是协助他们帮助一个人进入飞船离开。</p>
 <p>行动开始之前我遇到了爱人，我告诉她这个国度有问题，去坐宇宙飞船离开，我会在那里等她。我带着一名自由组织人员开始进入，这里开始有电影《雪国列车》的画面感，我们进入很长的通道连廊，每过一个连廊都要打开一个门。就在快要到达终点的时候，后方传来了爆炸和警报，在紧急之中，我和另一位组织人员终于打开了最后一扇门进入了飞船。飞船是碟形的，里面坐满了权贵，纸醉金迷。我走到窗边焦急地等待爱人，而她居然神奇出现了。我拥抱她。这个期间有极大的焦虑以及满足释怀感。而此刻飞船立刻起飞，贴着地面不高开始飞行。我们从而看到了暴乱的军队在攻击航空基地的场景，很多人中单倒地。那名自由组织人员说他们将会在 2 天之内攻下这里或者全部死亡。</p>
 <p>飞船开始加速，贴着海面，飞过高山，越来越快，快到仿佛在时空隧道里面飞行。随后窗外出现了中东的佩特拉古城，埃及的金字塔、狮身人面像，以及我已经遗忘了的古迹。最后旱地直拔，冲出了地球&hellip;&hellip;</p>
-
-  </div>
-</article>
-
-<nav class="post-nav">
-  
-  <a class="post-nav-prev" href="https://www.orechou.com/weekly/the-sennight-vol-001/">
-    <i class="fas fa-chevron-left"></i>
-    七日书 Vol.1
-  </a>
-  
-  
-</nav>
-
-<section class="related-posts">
-  <h2 class="related-heading">Related</h2>
-  <ul class="related-list"><li class="related-item">
-      <a href="https://www.orechou.com/weekly/the-sennight-vol-001/" class="related-link">
-        <span class="related-title">七日书 Vol.1</span>
-        <span class="related-date"><time datetime="2026-07-05 22:00:00 &#43;0800 &#43;0800">2026-07-05</time></span>
-      </a>
-    </li></ul>
-</section>
-
-
-
-
-
-
-
-
-  
-    
-  
-
-
-
-
-  
-
-
-
-
-
-
-
-    <footer id="footer">
-  <div class="footer-left">
-    Copyright  &copy; 2026  奥力手记 
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-         
-        <li><a href="/">Home</a></li>
-         
-        <li><a href="/posts">Posts</a></li>
-         
-        <li><a href="/weekly">Weekly</a></li>
-         
-        <li><a href="/diary">Diary</a></li>
-         
-        <li><a href="/neodb">Library</a></li>
-         
-        <li><a href="/paintings">Paintings</a></li>
-         
-        <li><a href="/about">About</a></li>
+</div>
         
-      </ul>
-    </nav>
-  </div>
+          <ul class="article-tags" aria-label="标签"><li><a href="/tags/weekly/" rel="tag">#Weekly</a></li></ul>
+        
+        
+          <nav class="article-neighbours" aria-label="相邻文章">
+            <a rel="prev" href="/weekly/the-sennight-vol-001/"><span>← 上一篇</span>七日书 Vol.1</a>
+            
+          </nav>
+        
+        
+  
+  
+  
+  
+    <section class="related" aria-labelledby="related-title">
+      <div class="section-header"><h2 id="related-title">相关文章</h2></div>
+      <ul class="entries"><li>
+  <a class="entry" href="/weekly/the-sennight-vol-001/">
+    
+  <time datetime="2026-07-05">2026-07-05</time>
+
+
+    <span class="entry-title">七日书 Vol.1</span>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
+</li>
+</ul>
+    </section>
+  
+
+
+      </div>
+    </div>
+  </article>
+
+  </main>
+  <footer class="frame site-footer">
+  <a class="footer-title site-title" href="/">奥力手记</a>
+  <small>© 2026 OreChou</small>
+  <nav aria-label="页脚链接">
+    <a href="https://orechou.com/">个人主页 <span aria-hidden="true">↗</span></a>
+    
+      <a href="https://github.com/orechou">GitHub <span aria-hidden="true">↗</span></a>
+    
+      
+    
+      
+    
+    <a href="/index.xml">RSS</a>
+    
+      
+        <details class="footer-music">
+          <summary>音乐</summary>
+          <ul><li><span>生活在别处的你 · 毛不易/中岛美嘉</span><audio controls preload="none" src="/music/another-me.mp3" aria-label="生活在别处的你"></audio></li></ul>
+        </details>
+      
+    
+  </nav>
 </footer>
 
-
+  <dialog class="search-dialog" aria-label="搜索" data-search data-index="/searchindex.json" data-empty="没有找到相关文章。" data-error="搜索索引加载失败。">
+  <div class="search-heading">
+    <label class="search-field" for="search-query">
+      <span class="search-icon" aria-hidden="true"></span>
+      <input id="search-query" type="search" aria-label="搜索" placeholder="搜索标题或正文…" autocomplete="off" autofocus>
+    </label>
+    <form method="dialog">
+      <button type="submit" class="search-close" aria-label="关闭"><kbd aria-hidden="true">Esc</kbd></button>
+    </form>
   </div>
-
-  
-
-
-<script>window.musicData = [{"artist":"毛不易/中岛美嘉","cover":"/images/music/another-me.jpg","src":"/music/another-me.mp3","title":"生活在别处的你"}];</script>
-<audio id="music-player-audio" style="display:none"></audio>
-<script src="/js/music-player.8dfee7676a1480e0b5e02a15d3e6071d5c63c1e6ccb05de288c2b4b52aeb947c0ae6ddb71c803a2dbc57bb162bf18392f0cfa1ef1c332936c5c9ca30d6d2c13b.js" integrity="sha512-jf7nZ2oUgOC14CoV0&#43;YHHVxjwebMsF3iiMK0tSrrlHwK5t23HIA6LbxXuxYr8YOS8M&#43;h7xwzKTbFycow1tLBOw==" crossorigin="anonymous" defer></script>
-
-
-
-
-  
-
-<div class="search-modal" id="search-modal" hidden aria-hidden="true" data-index-url="/searchindex.json">
-  <div class="search-modal-overlay" data-search-close></div>
-  <div class="search-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
-    <span id="search-modal-title" class="sr-only">Search</span>
-    <div class="search-modal-header">
-      <i class="fas fa-search search-modal-icon" aria-hidden="true"></i>
-      <input
-        type="search"
-        class="search-modal-input"
-        id="search-modal-input"
-        autocomplete="off"
-        autocapitalize="off"
-        autocorrect="off"
-        spellcheck="false"
-        placeholder="Search posts…"
-        aria-label="Search"
-        role="combobox"
-        aria-expanded="true"
-        aria-controls="search-modal-results"
-        aria-autocomplete="list"
-      >
-      <kbd class="search-modal-esc" data-search-close>ESC</kbd>
-    </div>
-    <div class="search-modal-body">
-      <ul class="search-modal-results" id="search-modal-results" role="listbox" aria-label="Search"></ul>
-      <div class="search-modal-status" id="search-modal-status" role="status" aria-live="polite"></div>
-    </div>
-    <div class="search-modal-footer">
-      <span class="search-modal-hint"><kbd>&#8593;</kbd><kbd>&#8595;</kbd> navigate</span>
-      <span class="search-modal-hint"><kbd>&#8629;</kbd> open</span>
-      <span class="search-modal-hint"><kbd>esc</kbd> close</span>
-    </div>
+  <div class="search-body">
+    <p class="search-status" role="status"></p>
+    <ul class="search-results"></ul>
   </div>
-</div>
-
-
-
-  <script src="/js/common.40c732ca995a53961183fd69ede8829f49ce6a6c8badaf4b1060c58d10ed4cfad4e5b1dc1a43e98d6f01e9174d96176b4705ce1fe4f4e232fa1220017d71fb38.js" integrity="sha512-QMcyyplaU5YRg/1p7eiCn0nOamyLra9LEGDFjRDtTPrU5bHcGkPpjW8B6RdNlhdrRwXOH&#43;T04jL6EiABfXH7OA==" crossorigin="anonymous" defer></script>
-
-  <script src="/js/spa-router.03b8597931cd0e6d4e395651499d5910e423e0c708fc1a34d10e1e79e77fccfaf61c1b9f90edef16a6ed10a8f1326f482c65c8b2ce7d673a39be03260253bf42.js" integrity="sha512-A7hZeTHNDm1OOVZRSZ1ZEOQj4McI/Bo00Q4eeed/zPr2HBufkO3vFqbtEKjxMm9ILGXIss59Zzo5vgMmAlO/Qg==" crossorigin="anonymous" defer></script>
-
-  <script src="/js/code-copy.96d7d11c59f8d6f59359bda77ef8cc404a7f10a3a11ddaefe26ed3484e61f3671391cc1661eb9f33cd40ef8f066b79321c3d54f13327b9c88dd8d465348f8bbf.js" integrity="sha512-ltfRHFn41vWTWb2nfvjMQEp/EKOhHdrv4m7TSE5h82cTkcwWYeufM81A748Ga3kyHD1U8TMnuciN2NRlNI&#43;Lvw==" crossorigin="anonymous" defer></script>
-
-  <script src="/js/main.97869f69e9e01fc10f29110a65133ed002d32b7637ec1de997a8a4fdbb8020f4f6626012d86fc4b72b802dac445ff33f03df797e7877e728892e29330ed06340.js" integrity="sha512-l4afaengH8EPKREKZRM&#43;0ALTK3Y37B3pl6ik/buAIPT2YmAS2G/EtyuALaxEX/M/A995fnh35yiJLikzDtBjQA==" crossorigin="anonymous" defer></script>
-
-  <script src="/js/reading-progress.e2ccd9f870ae689c9be16a5a567df2cb2a885c43064c773d82f6dcdb6229b72aa4ef375b5374b6ed526393ddfbe28f34d5f6c4026ed730e02ac9f54fbb2caea8.js" integrity="sha512-4szZ&#43;HCuaJyb4WpaVn3yyyqIXEMGTHc9gvbc22Iptyqk7zdbU3S27VJjk9374o801fbEAm7XMOAqyfVPuyyuqA==" crossorigin="anonymous" defer></script>
+</dialog>
 
   
-  <script src=/lib/fuse/fuse.basic.min.js defer></script>
-  <script src="/js/search.4ece7f32e0c97ee0631d11686863f9639bd2e672b514928e21c367d2de1b1dd9231231525033691679a6b45c89ab1b80b5c06603c448a1a6e13993843c73d8ce.js" integrity="sha512-Ts5/MuDJfuBjHRFoaGP5Y5vS5nK1FJKOIcNn0t4bHdkjEjFSUDNpFnmmtFyJqxuAtcBmA8RIoabhOZOEPHPYzg==" crossorigin="anonymous" defer></script>
+<script src="/js/kami.min.5e7686dbd4b9c6d29c09d3d78571fee61af557918be7263a08bbac9dd229ca29.js" integrity="sha256-XnaG29S5xtKcCdPXhXH&#43;5hr1V5GL5yY6CLusndIpyik=" defer></script>
 
-  
-  
 </body>
 </html>
