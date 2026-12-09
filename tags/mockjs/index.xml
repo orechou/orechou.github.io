@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Mockjs on 奥力手记</title>
-		<link>https://www.orechou.com/tags/mockjs/</link>
+		<link>https://blog.orechou.com/tags/mockjs/</link>
 		<description>Recent content in Mockjs on 奥力手记</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Mon, 11 Sep 2023 20:50:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://www.orechou.com/tags/mockjs/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://blog.orechou.com/tags/mockjs/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>关于接口 mock 的技术实现</title>
-				<link>https://www.orechou.com/posts/2023/49-the-practise-mock-api/</link>
+				<link>https://blog.orechou.com/posts/2023/49-the-practise-mock-api/</link>
 				<pubDate>Mon, 11 Sep 2023 20:50:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/49-the-practise-mock-api/</guid>
+				<guid>https://blog.orechou.com/posts/2023/49-the-practise-mock-api/</guid>
 				<description>&lt;p&gt;最近在做接口 mock 的功能，用到了一些新的技术，主要有 OpenAPI 规范、JsonSchema 和 mockjs。这里简单的记录下技术方案，以及过程中曾踩到的坑。&lt;/p&gt;&#xA;&lt;h1 id=&#34;原理&#34;&gt;原理&lt;/h1&gt;&#xA;&lt;p&gt;整个的原理比较简单，首先 OpenAPI 定义了一套接口规范，按照这个规范我们可以准确的描述一个接口，比如接口的方法类型、出入参格式和内容描述。这是 OpenAPI 规范中文版的&lt;a href=&#34;https://openapi.apifox.cn/&#34;&gt;文档地址&lt;/a&gt;。Apifox、Postman 等接口管理工具对接口的定义也是以这个规范进行存储的。我们可以通过这个&lt;a href=&#34;https://editor.swagger.io/&#34;&gt;地址&lt;/a&gt;很直观的观察一份 OpenAPI 规范的接口数据是什么样的。&lt;/p&gt;</description>
 			</item>
 	</channel>

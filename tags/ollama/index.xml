@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Ollama on 奥力手记</title>
-		<link>https://www.orechou.com/tags/ollama/</link>
+		<link>https://blog.orechou.com/tags/ollama/</link>
 		<description>Recent content in Ollama on 奥力手记</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Thu, 21 May 2026 16:00:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://www.orechou.com/tags/ollama/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://blog.orechou.com/tags/ollama/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>无限 token？试试在 MacBook 上使用 Ollama</title>
-				<link>https://www.orechou.com/posts/2026/08-how-to-use-ollama-in-macbook/</link>
+				<link>https://blog.orechou.com/posts/2026/08-how-to-use-ollama-in-macbook/</link>
 				<pubDate>Thu, 21 May 2026 16:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/08-how-to-use-ollama-in-macbook/</guid>
+				<guid>https://blog.orechou.com/posts/2026/08-how-to-use-ollama-in-macbook/</guid>
 				<description>&lt;p&gt;近期在外部刷到一个帖子，大意是 gpt-3.5 模型套上 harness 也能干活。这一下打开了我的思路，或许我可以在本地上用 Ollama 试试效果。&lt;/p&gt;&#xA;&lt;h2 id=&#34;前景介绍&#34;&gt;前景介绍&lt;/h2&gt;&#xA;&lt;p&gt;电脑配置是 M2 max，64GB 版本。后续文中的一切效果均建立在该配置的基础上。&lt;/p&gt;</description>
 			</item>
 	</channel>

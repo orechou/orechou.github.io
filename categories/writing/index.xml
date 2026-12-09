@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Writing on 奥力手记</title>
-		<link>https://www.orechou.com/categories/writing/</link>
+		<link>https://blog.orechou.com/categories/writing/</link>
 		<description>Recent content in Writing on 奥力手记</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,19 +12,19 @@
 		
 			<lastBuildDate>Sat, 16 May 2026 14:30:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://www.orechou.com/categories/writing/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://blog.orechou.com/categories/writing/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>如何搭建一个存在于世界终结的博客</title>
-				<link>https://www.orechou.com/posts/2026/07-how-to-build-a-self-host-blog/</link>
+				<link>https://blog.orechou.com/posts/2026/07-how-to-build-a-self-host-blog/</link>
 				<pubDate>Sat, 16 May 2026 14:30:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/07-how-to-build-a-self-host-blog/</guid>
+				<guid>https://blog.orechou.com/posts/2026/07-how-to-build-a-self-host-blog/</guid>
 				<description>&lt;p&gt;我的博客 &lt;code&gt;orechou.com&lt;/code&gt;，是我的数字自留地，上面内容的发表、监管不依赖于任何平台，只依赖于现在科技世界的基础设施的存在。也即是说它将存在于这个世界，直至人类文明的消失，如果我不会主动删除它的话。hhh。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Blog Phoenix Project</title>
-				<link>https://www.orechou.com/posts/2024/blog-phoenix-project/</link>
+				<link>https://blog.orechou.com/posts/2024/blog-phoenix-project/</link>
 				<pubDate>Fri, 16 Feb 2024 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2024/blog-phoenix-project/</guid>
+				<guid>https://blog.orechou.com/posts/2024/blog-phoenix-project/</guid>
 				<description>&lt;p&gt;换了城市和工作之后，一直比较忙，所以博客的内容更新一直耽搁了。年前回顾了一下以往的博客内容，质量其实很差。我想改变一下现状，让自己的博客存在得更加有意义。其实我的生活开始渐入正规，我的人生目标似乎也是一直在追寻自我价值。我可以投入更多的时间来维护好 Blog 这块，完全能够归于我自己掌控的地方。我将在这里更新想要分享的内容，书、影、音等人生足迹，以及内心的世界。&lt;/p&gt;</description>
 			</item>
 	</channel>

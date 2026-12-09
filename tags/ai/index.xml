@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>AI on 奥力手记</title>
-		<link>https://www.orechou.com/tags/ai/</link>
+		<link>https://blog.orechou.com/tags/ai/</link>
 		<description>Recent content in AI on 奥力手记</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,40 +12,40 @@
 		
 			<lastBuildDate>Mon, 01 Jun 2026 19:00:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://www.orechou.com/tags/ai/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://blog.orechou.com/tags/ai/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>如何快速搭建你的 Agent 团队，体验当老板的感觉</title>
-				<link>https://www.orechou.com/posts/2026/09-my-ai-agent-team/</link>
+				<link>https://blog.orechou.com/posts/2026/09-my-ai-agent-team/</link>
 				<pubDate>Mon, 01 Jun 2026 19:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/09-my-ai-agent-team/</guid>
+				<guid>https://blog.orechou.com/posts/2026/09-my-ai-agent-team/</guid>
 				<description>&lt;p&gt;今年年初的时候为了使用 OpenClaw，我翻出了 10 年前的两台 MacBook 来折腾。作为爆火的现象级 Agent 产品，OpenClaw 从大洋彼岸红到了国内，火到一波无意义的焦虑在国内散播。之后也折腾了 Hermes。但用下来总觉得差强人意，需要去搞一堆复杂的配置，选模型，选技能等等。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>无限 token？试试在 MacBook 上使用 Ollama</title>
-				<link>https://www.orechou.com/posts/2026/08-how-to-use-ollama-in-macbook/</link>
+				<link>https://blog.orechou.com/posts/2026/08-how-to-use-ollama-in-macbook/</link>
 				<pubDate>Thu, 21 May 2026 16:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/08-how-to-use-ollama-in-macbook/</guid>
+				<guid>https://blog.orechou.com/posts/2026/08-how-to-use-ollama-in-macbook/</guid>
 				<description>&lt;p&gt;近期在外部刷到一个帖子，大意是 gpt-3.5 模型套上 harness 也能干活。这一下打开了我的思路，或许我可以在本地上用 Ollama 试试效果。&lt;/p&gt;&#xA;&lt;h2 id=&#34;前景介绍&#34;&gt;前景介绍&lt;/h2&gt;&#xA;&lt;p&gt;电脑配置是 M2 max，64GB 版本。后续文中的一切效果均建立在该配置的基础上。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>AI 使用指南：如何用上最强的模型服务</title>
-				<link>https://www.orechou.com/posts/2026/04-claude-code-codex-subscription/</link>
+				<link>https://blog.orechou.com/posts/2026/04-claude-code-codex-subscription/</link>
 				<pubDate>Mon, 27 Apr 2026 20:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/04-claude-code-codex-subscription/</guid>
+				<guid>https://blog.orechou.com/posts/2026/04-claude-code-codex-subscription/</guid>
 				<description>&lt;p&gt;Anthropic 家的 Claude 和 OpenAI 家的 ChatGPT 是目前最强的两个 AI 模型，但国内用户想用上它们的付费版，门槛不低——不支持国内支付、虚拟信用卡容易封号、各种渠道鱼龙混杂。&#xA;这篇文章把从注册到订阅的完整流程讲清楚，苹果用户有一条相对最稳的路。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>8个月从零到第一！Claude Code为什么能颠覆AI编程界？</title>
-				<link>https://www.orechou.com/posts/2026/02-why-claude-code-top-one/</link>
+				<link>https://blog.orechou.com/posts/2026/02-why-claude-code-top-one/</link>
 				<pubDate>Sat, 14 Mar 2026 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2026/02-why-claude-code-top-one/</guid>
+				<guid>https://blog.orechou.com/posts/2026/02-why-claude-code-top-one/</guid>
 				<description>&lt;p&gt;2025年5月，Claude Code悄然发布，几乎没有人把它当回事。&lt;/p&gt;&#xA;&lt;p&gt;彼时，GitHub Copilot已经深入企业血脉，Cursor凭借流畅的IDE体验赢得一大批开发者拥护，AI编程工具的格局看似已经固化。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【AI 赋能小日常】使用 ChatGPT 辅助编程</title>
-				<link>https://www.orechou.com/posts/2023/use-chatgpt-program/</link>
+				<link>https://blog.orechou.com/posts/2023/use-chatgpt-program/</link>
 				<pubDate>Wed, 14 Jun 2023 18:30:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/use-chatgpt-program/</guid>
+				<guid>https://blog.orechou.com/posts/2023/use-chatgpt-program/</guid>
 				<description>&lt;p&gt;最近半导体和 AI 概念股狂涨，在二级市场没有搭上这趟车的我坐不住了。不敢追高的我只能写一写博客来缓解郁闷的心情。这篇文章是我作为程序员，介绍一下日常工作里，如何使用 ChatGPT 简化我的工作。&lt;/p&gt;</description>
 			</item>
 	</channel>

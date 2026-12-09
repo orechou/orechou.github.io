@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Categories on 奥力手记</title>
-		<link>https://www.orechou.com/categories/</link>
+		<link>https://blog.orechou.com/categories/</link>
 		<description>Recent content in Categories on 奥力手记</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,61 +12,61 @@
 		
 			<lastBuildDate>Mon, 01 Jun 2026 19:00:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://www.orechou.com/categories/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://blog.orechou.com/categories/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>AI</title>
-				<link>https://www.orechou.com/categories/ai/</link>
+				<link>https://blog.orechou.com/categories/ai/</link>
 				<pubDate>Mon, 01 Jun 2026 19:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/categories/ai/</guid>
+				<guid>https://blog.orechou.com/categories/ai/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>MacBook</title>
-				<link>https://www.orechou.com/categories/macbook/</link>
+				<link>https://blog.orechou.com/categories/macbook/</link>
 				<pubDate>Thu, 21 May 2026 16:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/categories/macbook/</guid>
+				<guid>https://blog.orechou.com/categories/macbook/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Writing</title>
-				<link>https://www.orechou.com/categories/writing/</link>
+				<link>https://blog.orechou.com/categories/writing/</link>
 				<pubDate>Sat, 16 May 2026 14:30:00 +0800</pubDate>
-				<guid>https://www.orechou.com/categories/writing/</guid>
+				<guid>https://blog.orechou.com/categories/writing/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Life</title>
-				<link>https://www.orechou.com/categories/life/</link>
+				<link>https://blog.orechou.com/categories/life/</link>
 				<pubDate>Thu, 14 May 2026 22:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/categories/life/</guid>
+				<guid>https://blog.orechou.com/categories/life/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Reading</title>
-				<link>https://www.orechou.com/categories/reading/</link>
+				<link>https://blog.orechou.com/categories/reading/</link>
 				<pubDate>Wed, 13 May 2026 18:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/categories/reading/</guid>
+				<guid>https://blog.orechou.com/categories/reading/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>MacOS</title>
-				<link>https://www.orechou.com/categories/macos/</link>
+				<link>https://blog.orechou.com/categories/macos/</link>
 				<pubDate>Tue, 24 Mar 2026 20:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/categories/macos/</guid>
+				<guid>https://blog.orechou.com/categories/macos/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Tech</title>
-				<link>https://www.orechou.com/categories/tech/</link>
+				<link>https://blog.orechou.com/categories/tech/</link>
 				<pubDate>Mon, 11 Sep 2023 20:50:00 +0000</pubDate>
-				<guid>https://www.orechou.com/categories/tech/</guid>
+				<guid>https://blog.orechou.com/categories/tech/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Investment</title>
-				<link>https://www.orechou.com/categories/investment/</link>
+				<link>https://blog.orechou.com/categories/investment/</link>
 				<pubDate>Sun, 16 Apr 2023 23:30:00 +0000</pubDate>
-				<guid>https://www.orechou.com/categories/investment/</guid>
+				<guid>https://blog.orechou.com/categories/investment/</guid>
 				<description></description>
 			</item>
 	</channel>

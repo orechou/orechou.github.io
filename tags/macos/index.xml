@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>MacOS on 奥力手记</title>
-		<link>https://www.orechou.com/tags/macos/</link>
+		<link>https://blog.orechou.com/tags/macos/</link>
 		<description>Recent content in MacOS on 奥力手记</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Tue, 24 Mar 2026 20:00:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://www.orechou.com/tags/macos/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://blog.orechou.com/tags/macos/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>如何管理 macOS 应用更新</title>
-				<link>https://www.orechou.com/posts/2026/03-macos-app-upgrade/</link>
+				<link>https://blog.orechou.com/posts/2026/03-macos-app-upgrade/</link>
 				<pubDate>Tue, 24 Mar 2026 20:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/03-macos-app-upgrade/</guid>
+				<guid>https://blog.orechou.com/posts/2026/03-macos-app-upgrade/</guid>
 				<description>&lt;p&gt;我目前的主力生产电脑是 2023 年的 MacBook Pro，配置是 M2 Max，64GB 内存版本。我是一名 AI 软件工程师，所以平时折腾、安装各种软件也是高频的操作，并且我对数字产品有着更新洁癖：即总想要把所有的设备、以及设备中的软件都更新到最新的系统、版本。&lt;/p&gt;</description>
 			</item>
 	</channel>

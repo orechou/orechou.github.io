@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Writing on 奥力手记</title>
-		<link>https://www.orechou.com/tags/writing/</link>
+		<link>https://blog.orechou.com/tags/writing/</link>
 		<description>Recent content in Writing on 奥力手记</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Sat, 16 May 2026 14:30:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://www.orechou.com/tags/writing/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://blog.orechou.com/tags/writing/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>如何搭建一个存在于世界终结的博客</title>
-				<link>https://www.orechou.com/posts/2026/07-how-to-build-a-self-host-blog/</link>
+				<link>https://blog.orechou.com/posts/2026/07-how-to-build-a-self-host-blog/</link>
 				<pubDate>Sat, 16 May 2026 14:30:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/07-how-to-build-a-self-host-blog/</guid>
+				<guid>https://blog.orechou.com/posts/2026/07-how-to-build-a-self-host-blog/</guid>
 				<description>&lt;p&gt;我的博客 &lt;code&gt;orechou.com&lt;/code&gt;，是我的数字自留地，上面内容的发表、监管不依赖于任何平台，只依赖于现在科技世界的基础设施的存在。也即是说它将存在于这个世界，直至人类文明的消失，如果我不会主动删除它的话。hhh。&lt;/p&gt;</description>
 			</item>
 	</channel>

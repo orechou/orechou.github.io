@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Posts on 奥力手记</title>
-		<link>https://www.orechou.com/posts/</link>
+		<link>https://blog.orechou.com/posts/</link>
 		<description>Recent content in Posts on 奥力手记</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,376 +12,376 @@
 		
 			<lastBuildDate>Mon, 01 Jun 2026 19:00:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://www.orechou.com/posts/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://blog.orechou.com/posts/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>如何快速搭建你的 Agent 团队，体验当老板的感觉</title>
-				<link>https://www.orechou.com/posts/2026/09-my-ai-agent-team/</link>
+				<link>https://blog.orechou.com/posts/2026/09-my-ai-agent-team/</link>
 				<pubDate>Mon, 01 Jun 2026 19:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/09-my-ai-agent-team/</guid>
+				<guid>https://blog.orechou.com/posts/2026/09-my-ai-agent-team/</guid>
 				<description>&lt;p&gt;今年年初的时候为了使用 OpenClaw，我翻出了 10 年前的两台 MacBook 来折腾。作为爆火的现象级 Agent 产品，OpenClaw 从大洋彼岸红到了国内，火到一波无意义的焦虑在国内散播。之后也折腾了 Hermes。但用下来总觉得差强人意，需要去搞一堆复杂的配置，选模型，选技能等等。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>无限 token？试试在 MacBook 上使用 Ollama</title>
-				<link>https://www.orechou.com/posts/2026/08-how-to-use-ollama-in-macbook/</link>
+				<link>https://blog.orechou.com/posts/2026/08-how-to-use-ollama-in-macbook/</link>
 				<pubDate>Thu, 21 May 2026 16:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/08-how-to-use-ollama-in-macbook/</guid>
+				<guid>https://blog.orechou.com/posts/2026/08-how-to-use-ollama-in-macbook/</guid>
 				<description>&lt;p&gt;近期在外部刷到一个帖子，大意是 gpt-3.5 模型套上 harness 也能干活。这一下打开了我的思路，或许我可以在本地上用 Ollama 试试效果。&lt;/p&gt;&#xA;&lt;h2 id=&#34;前景介绍&#34;&gt;前景介绍&lt;/h2&gt;&#xA;&lt;p&gt;电脑配置是 M2 max，64GB 版本。后续文中的一切效果均建立在该配置的基础上。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>如何搭建一个存在于世界终结的博客</title>
-				<link>https://www.orechou.com/posts/2026/07-how-to-build-a-self-host-blog/</link>
+				<link>https://blog.orechou.com/posts/2026/07-how-to-build-a-self-host-blog/</link>
 				<pubDate>Sat, 16 May 2026 14:30:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/07-how-to-build-a-self-host-blog/</guid>
+				<guid>https://blog.orechou.com/posts/2026/07-how-to-build-a-self-host-blog/</guid>
 				<description>&lt;p&gt;我的博客 &lt;code&gt;orechou.com&lt;/code&gt;，是我的数字自留地，上面内容的发表、监管不依赖于任何平台，只依赖于现在科技世界的基础设施的存在。也即是说它将存在于这个世界，直至人类文明的消失，如果我不会主动删除它的话。hhh。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>《生活在别处的你》（Another me）</title>
-				<link>https://www.orechou.com/posts/2026/06-another-you/</link>
+				<link>https://blog.orechou.com/posts/2026/06-another-you/</link>
 				<pubDate>Thu, 14 May 2026 22:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/06-another-you/</guid>
+				<guid>https://blog.orechou.com/posts/2026/06-another-you/</guid>
 				<description>&lt;p&gt;今天，比较开心。有位读者读到我发表公众号上的一篇文章之后，关注到了这个博客。我开心于自己的一些内容会有人来阅读，能够给人带去一些能量。又感谢于这位读者反馈给我带来的能量。我无法过多地形容这种感觉，可能这是一种同频的共鸣。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>放弃微信读书之后，我搭建了自己的读书系统</title>
-				<link>https://www.orechou.com/posts/2026/05-about-reading-system/</link>
+				<link>https://blog.orechou.com/posts/2026/05-about-reading-system/</link>
 				<pubDate>Wed, 13 May 2026 18:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/05-about-reading-system/</guid>
+				<guid>https://blog.orechou.com/posts/2026/05-about-reading-system/</guid>
 				<description>&lt;p&gt;近期，应该说是很久，没有玩游戏了。PS5、Switch 早已吃灰，手机上的 COC 也卸载了。家庭、工作之外的一点自我时间，除了鼓捣一些数码设备之外，其余的都投入到了阅读。这篇文章就分享一下我现在的读书系统。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>读《我看见的世界》</title>
-				<link>https://www.orechou.com/posts/2026/the-worlds-i-see-reading/</link>
+				<link>https://blog.orechou.com/posts/2026/the-worlds-i-see-reading/</link>
 				<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2026/the-worlds-i-see-reading/</guid>
+				<guid>https://blog.orechou.com/posts/2026/the-worlds-i-see-reading/</guid>
 				<description>《我看见的世界：李飞飞自传》既是李飞飞的个人史，也是一部波澜壮阔、跌宕起伏的人工智能发展史。在这本书里，李飞飞回忆了自己从底层移民成长到顶尖科学家的经历。她度过了困顿艰辛的青少年时代，但对科学的热爱不断激励着她持续追寻人生的&amp;quot;北极星&amp;quot;，并最终走进科学的殿堂。当李飞飞和家人努力适应在美国的生活时，恰逢现代人工智能开始不断取得突破。她不断开启新的科学征程，并确立了自己在计算机视觉领域的科学使命，取得了非凡的成就。在这本书里，她详细记录了这些重大时刻的关键细节。同时，李飞飞也对未来人工智能的发展方向提出了自己的判断和警醒，核心就是&amp;quot;以人为本&amp;quot;，让人工智能真正推动人类的发展，而不是成为威胁。这本书既是对重大科学突破幕后的精彩窥探，也是一位女性用好奇心和勇气突破人生困境的故事。它不仅证明了即使是最技术性的学术研究也需要激情，更加表明永不停歇的好奇心可以激发无尽的科技创新。</description>
 			</item>
 			<item>
 				<title>AI 使用指南：如何用上最强的模型服务</title>
-				<link>https://www.orechou.com/posts/2026/04-claude-code-codex-subscription/</link>
+				<link>https://blog.orechou.com/posts/2026/04-claude-code-codex-subscription/</link>
 				<pubDate>Mon, 27 Apr 2026 20:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/04-claude-code-codex-subscription/</guid>
+				<guid>https://blog.orechou.com/posts/2026/04-claude-code-codex-subscription/</guid>
 				<description>&lt;p&gt;Anthropic 家的 Claude 和 OpenAI 家的 ChatGPT 是目前最强的两个 AI 模型，但国内用户想用上它们的付费版，门槛不低——不支持国内支付、虚拟信用卡容易封号、各种渠道鱼龙混杂。&#xA;这篇文章把从注册到订阅的完整流程讲清楚，苹果用户有一条相对最稳的路。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>如何管理 macOS 应用更新</title>
-				<link>https://www.orechou.com/posts/2026/03-macos-app-upgrade/</link>
+				<link>https://blog.orechou.com/posts/2026/03-macos-app-upgrade/</link>
 				<pubDate>Tue, 24 Mar 2026 20:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/posts/2026/03-macos-app-upgrade/</guid>
+				<guid>https://blog.orechou.com/posts/2026/03-macos-app-upgrade/</guid>
 				<description>&lt;p&gt;我目前的主力生产电脑是 2023 年的 MacBook Pro，配置是 M2 Max，64GB 内存版本。我是一名 AI 软件工程师，所以平时折腾、安装各种软件也是高频的操作，并且我对数字产品有着更新洁癖：即总想要把所有的设备、以及设备中的软件都更新到最新的系统、版本。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>8个月从零到第一！Claude Code为什么能颠覆AI编程界？</title>
-				<link>https://www.orechou.com/posts/2026/02-why-claude-code-top-one/</link>
+				<link>https://blog.orechou.com/posts/2026/02-why-claude-code-top-one/</link>
 				<pubDate>Sat, 14 Mar 2026 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2026/02-why-claude-code-top-one/</guid>
+				<guid>https://blog.orechou.com/posts/2026/02-why-claude-code-top-one/</guid>
 				<description>&lt;p&gt;2025年5月，Claude Code悄然发布，几乎没有人把它当回事。&lt;/p&gt;&#xA;&lt;p&gt;彼时，GitHub Copilot已经深入企业血脉，Cursor凭借流畅的IDE体验赢得一大批开发者拥护，AI编程工具的格局看似已经固化。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>一件过去的事物</title>
-				<link>https://www.orechou.com/posts/2026/01-a-passed-thing/</link>
+				<link>https://blog.orechou.com/posts/2026/01-a-passed-thing/</link>
 				<pubDate>Sun, 08 Feb 2026 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2026/01-a-passed-thing/</guid>
+				<guid>https://blog.orechou.com/posts/2026/01-a-passed-thing/</guid>
 				<description>&lt;p&gt;EDC 中，耳机是我除了手机之外使用频率的物件。上个月我的一代 AirPods Pro 充电外壳摔坏了，只是单纯的外壳破损，但还是能用。这个耳机已经用了快 6 年了，几乎每天使用，续航也大不如之前。于是就在考虑换新的耳机，看了 AirPods Pro3、Sony 、Beats 这三款，但实在没有购买的欲望。最后我找出来了放在公司一直没怎么用的 Sony WH-1000XM2，这款耳机是我在读研时购买的，2018 年 1 月，快 8 年了，当时价格是 2599。耳机罩和头罩的人造皮已经坏掉了，露出了织物布，导致降噪的效果没那么好。基本是战损级别，但是功能没坏，续航也比 AirPods Pro 长太多了。我就想着能否让他能复活，经过一番研究发现耳罩是可以更换的，于是立刻行动上 PDD 买了一对耳罩。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>读《連結:從石器時代到AI紀元》</title>
-				<link>https://www.orechou.com/posts/2026/nexus-reading/</link>
+				<link>https://blog.orechou.com/posts/2026/nexus-reading/</link>
 				<pubDate>Sat, 03 Jan 2026 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2026/nexus-reading/</guid>
+				<guid>https://blog.orechou.com/posts/2026/nexus-reading/</guid>
 				<description>故事，引領我們走在一起。書籍，傳播我們的觀念和神話。網際網路，承諾會提供無限的知識。演算法，瞭解了我們的祕密 ——然後，我們就互相對立了！現在與未來，AI將會做什麼？哈拉瑞的新巨作《連結》，以激勵人心的方式，講述了我們如何走到這一刻，以及現在必須做出的、攸關生存與發展的急迫決擇。《連結》透過人類大歷史的長鏡頭，檢視資訊網路與資訊流，如何將我們帶到AI紀元。哈拉瑞引導我們走過石器時代、經歷《聖經》正典化、印刷術的發明、大眾媒體的興起、以及民粹主義的重燃……例舉了羅馬帝國、秦帝國、天主教會、蘇聯等體制如何利用資訊技術來實現目標，無論是好是壞。資訊，既不是真理真相的原料，也不只是權力與武器；《連結》探索了許多極端之間、充滿希望的中間立場，在鐵幕落下、矽幕升起之際，重新發現我們共有的人性。封面鴿子圖案的意義：一、鴿子是電報發明以前，最快速的資訊傳遞工具。二、在《聖經》故事裡，鴿子、橄欖枝與彩虹，都是象徵和平與寬容的符號。三、本書第1章〈資訊是什麼？〉提到1918年的軍信鴿「謝爾阿米」，交纏了歷史事實與虛構故事，正代表了人類大歷史的本質。</description>
 			</item>
 			<item>
 				<title>读《地球编年史》</title>
-				<link>https://www.orechou.com/posts/2025/the-earth-chronicles-reading/</link>
+				<link>https://blog.orechou.com/posts/2025/the-earth-chronicles-reading/</link>
 				<pubDate>Mon, 15 Dec 2025 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2025/the-earth-chronicles-reading/</guid>
+				<guid>https://blog.orechou.com/posts/2025/the-earth-chronicles-reading/</guid>
 				<description>撒迦利亚·西琴 （Zecharia Sitchin，1920年7月11日－2010年10月9日）， 犹太人，科普作家和上古文化研究者，其代表作品是《地球编年史》系列， 主张尼比鲁行星碰撞学说。他的著作被广泛的翻译，并被转译成盲文，且在无线电台和电视台播出。从1976年起，他陆续出版了一部在全球范围内引起巨大反响的系列作品《地球编年史》。这套多达7部的开创性的大书，迄今为止已被译为30种语言出版，印刷近2000万册。作者的观点新颖而极富冲击力，使该系列图书的影响力持继30余年，至今不衰。 作为世界上少数能解读苏美尔楔形文字的学者，撇迦利亚·西琴同时也精通希伯来语、塞姆语和欧洲的各种语言他的研究遍及古巴比佗、古埃及、古印度和玛雅文化等领域，一生致力于人类起源的研究活动他的研究活动甚至被立为一门独立的学科：&amp;ldquo;西琴学&amp;rdquo;。 当然，最耐人寻昧也最有意义的是，他的研究表明，人类在太阳系中并不孤独，因为在经过了3600年的一个轨道运行周期后，第十二个天体即将返回并掠过它也许足以再次影响我们的近地点。</description>
 			</item>
 			<item>
 				<title>记一次车祸</title>
-				<link>https://www.orechou.com/posts/2025/car-accident-recording/</link>
+				<link>https://blog.orechou.com/posts/2025/car-accident-recording/</link>
 				<pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2025/car-accident-recording/</guid>
+				<guid>https://blog.orechou.com/posts/2025/car-accident-recording/</guid>
 				<description>&lt;p&gt;国庆节后上班的第一天开车上班出了一个全责事故，擦挂了停在路边的小货车。当时我在双车道的右车道行驶，右车道停了一辆小货车。我向左变道的过程中为避让左侧车，车身右边擦到了小货车的车尾，包含了反光镜、前后车门、后叶子板、后车轮胎和轮毂。&#xA;&#xA;&#xA;&#xA;  &lt;img src=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/model_y_accident.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; data-inline-image&gt;&#xA;&#xA;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>读《每周工作4小时》</title>
-				<link>https://www.orechou.com/posts/2024/the-4-hour-workweek/</link>
+				<link>https://blog.orechou.com/posts/2024/the-4-hour-workweek/</link>
 				<pubDate>Wed, 22 May 2024 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2024/the-4-hour-workweek/</guid>
+				<guid>https://blog.orechou.com/posts/2024/the-4-hour-workweek/</guid>
 				<description>《每周工作4小时》是一本从观念到行为，彻底改变你的工作方式和生活方式的书。它既是数字时代的职场励志书和创业指导书，也是新新人类的全球化生存手册和人生哲学书，中文简体字版将它定位为&amp;quot;全球化3.0个人版&amp;quot;。自2007年4月出版以来，这本书先后登上《华尔街日报》、《纽约时报》、《商业周刊》畅销书榜榜首，迄今已在全球29个国家和地区售出版权。和《世界是平的》一样，这是一本正在影响世界的书。全书以作者本人的创业经历和其他成功案例为基础，分&amp;quot;定位&amp;quot;&amp;ldquo;精简&amp;quot;&amp;ldquo;自控&amp;quot;&amp;ldquo;解放&amp;quot;四步，教你&amp;quot;告别朝九晚五，迈入新贵阶层&amp;rdquo;。</description>
 			</item>
 			<item>
 				<title>读《30岁人生开挂7步法》</title>
-				<link>https://www.orechou.com/posts/2024/seven-steps-to-mastering-life-at-30/</link>
+				<link>https://blog.orechou.com/posts/2024/seven-steps-to-mastering-life-at-30/</link>
 				<pubDate>Mon, 29 Apr 2024 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2024/seven-steps-to-mastering-life-at-30/</guid>
+				<guid>https://blog.orechou.com/posts/2024/seven-steps-to-mastering-life-at-30/</guid>
 				<description>一位失败青年通过读书和写作逆天改命的传奇故事！父母的长相都不错，可能是受了魔咒，自己的长相丑到怀疑是被捡来的；家里穷得叮当响，一家四口挤在没有热水暖气的破旧小区，还吃不起泡菜；高中拼命学习，成绩却只能上夜校大学，被暗恋的女孩拒绝……这样糟心的现实，足够摧毁一 个普通人的信念。有一天他突然领悟到&amp;quot;逆行者&amp;quot;的概念，发现人生像游戏一样也有通关技巧。利用逆行者七步法，他的人生得以彻底改变。复读2次后，在23岁&amp;quot;高龄&amp;quot;考入韩国全北大学哲学系，坚持读书和写作两年后，大学期间就能月入1万元；低门槛的分手咨询、电子书、垃圾代收等创业项目接连成功；零基础速成型热门带货短视频博主，授课收入2000万元，手持1600万元股票，还经营房产、咖啡厅、酒吧等。现在即使睡大觉也有月入50万元的被动收入。只要你愿意，你也能获得真正的自由。翻开本书，只要照着做，你就能反转人生！</description>
 			</item>
 			<item>
 				<title>执行力验证</title>
-				<link>https://www.orechou.com/posts/2024/test-execution-ability/</link>
+				<link>https://blog.orechou.com/posts/2024/test-execution-ability/</link>
 				<pubDate>Sun, 28 Apr 2024 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2024/test-execution-ability/</guid>
+				<guid>https://blog.orechou.com/posts/2024/test-execution-ability/</guid>
 				<description>&lt;p&gt;“从现在起，按照我说的做3件事情，每件事最长只需要20分钟。如果你做到了，我敢肯定你的生活会发生很大的变化。&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;创建一个博客，随便写一篇文章（打开计时器，精准地倒计时20分钟并开始）。&lt;/li&gt;&#xA;&lt;li&gt;创建一个YouTube，上传你手机上的任何视频（这个也要打开计时器，精准地倒计时20分钟并开始）。&lt;/li&gt;&#xA;&lt;li&gt;如果你不喜欢任务1、2的话，那就做自己最近感兴趣的事情中的任何一件吧（如进行20分钟的阅读等）。”&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;摘录自《30岁人生开挂7步法》。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>读《股票大作手回忆录》</title>
-				<link>https://www.orechou.com/posts/2024/reminiscences-of-a-stock-operator/</link>
+				<link>https://blog.orechou.com/posts/2024/reminiscences-of-a-stock-operator/</link>
 				<pubDate>Tue, 23 Apr 2024 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2024/reminiscences-of-a-stock-operator/</guid>
+				<guid>https://blog.orechou.com/posts/2024/reminiscences-of-a-stock-operator/</guid>
 				<description>本书以拉瑞·利文斯顿的第一人称撰写，记述了这位20世纪20年代华尔街的风云人物在股票交易方面的传奇经历和感悟，探讨了股票市场的本质、股票交易的原则以及参与各方的心理与策略。</description>
 			</item>
 			<item>
 				<title>小猫晚饭记</title>
-				<link>https://www.orechou.com/posts/2024/kittens-dinner/</link>
+				<link>https://blog.orechou.com/posts/2024/kittens-dinner/</link>
 				<pubDate>Mon, 26 Feb 2024 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2024/kittens-dinner/</guid>
+				<guid>https://blog.orechou.com/posts/2024/kittens-dinner/</guid>
 				<description>&lt;p&gt;晚上回家喂猫发生了一件比较好玩的事情，在这里记录一下。我家有两只猫咪，第一只叫 Pikachu，是一只金渐层公猫；另一只叫 Tyche，是一只美短母猫。两只都三岁多了，Pikachu 比 Tyche 大几个月的样子。Pikachu 性格上要高冷一些，Tyche 更亲主人一些。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Blog Phoenix Project</title>
-				<link>https://www.orechou.com/posts/2024/blog-phoenix-project/</link>
+				<link>https://blog.orechou.com/posts/2024/blog-phoenix-project/</link>
 				<pubDate>Fri, 16 Feb 2024 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2024/blog-phoenix-project/</guid>
+				<guid>https://blog.orechou.com/posts/2024/blog-phoenix-project/</guid>
 				<description>&lt;p&gt;换了城市和工作之后，一直比较忙，所以博客的内容更新一直耽搁了。年前回顾了一下以往的博客内容，质量其实很差。我想改变一下现状，让自己的博客存在得更加有意义。其实我的生活开始渐入正规，我的人生目标似乎也是一直在追寻自我价值。我可以投入更多的时间来维护好 Blog 这块，完全能够归于我自己掌控的地方。我将在这里更新想要分享的内容，书、影、音等人生足迹，以及内心的世界。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>写在巨人完结之后</title>
-				<link>https://www.orechou.com/posts/2023/50-attack-on-titan/</link>
+				<link>https://blog.orechou.com/posts/2023/50-attack-on-titan/</link>
 				<pubDate>Tue, 07 Nov 2023 20:50:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/50-attack-on-titan/</guid>
+				<guid>https://blog.orechou.com/posts/2023/50-attack-on-titan/</guid>
 				<description>&lt;p&gt;我是听了&lt;a href=&#34;https://open.spotify.com/album/29zQboLwKEpVNb7s2yktqd&#34;&gt;《ltterasshai》&lt;/a&gt;这首歌之后才去看的最终季后篇。&#xA;我很难过，难过的是，我终于也走到了对时间感知很弱，不断目睹青春、年少逝去的年龄。&lt;/p&gt;&#xA;&lt;p&gt;巨人这部漫画给了我很好的回忆。我不认为他的结尾很差，也不认为作品本身有立场、价值观的问题。战争、人与人之间的不信任、不理解，始终贯穿了人类历史，至今也是这样。你也不能指望一个十几岁的中二热血青年，就能完美解决人类战争问题，哪怕是他能够窥探过去与未来的记忆。巨人中人们，都在与命运战斗，但又真实地，无奈、牺牲（无畏或无意义）。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>关于接口 mock 的技术实现</title>
-				<link>https://www.orechou.com/posts/2023/49-the-practise-mock-api/</link>
+				<link>https://blog.orechou.com/posts/2023/49-the-practise-mock-api/</link>
 				<pubDate>Mon, 11 Sep 2023 20:50:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/49-the-practise-mock-api/</guid>
+				<guid>https://blog.orechou.com/posts/2023/49-the-practise-mock-api/</guid>
 				<description>&lt;p&gt;最近在做接口 mock 的功能，用到了一些新的技术，主要有 OpenAPI 规范、JsonSchema 和 mockjs。这里简单的记录下技术方案，以及过程中曾踩到的坑。&lt;/p&gt;&#xA;&lt;h1 id=&#34;原理&#34;&gt;原理&lt;/h1&gt;&#xA;&lt;p&gt;整个的原理比较简单，首先 OpenAPI 定义了一套接口规范，按照这个规范我们可以准确的描述一个接口，比如接口的方法类型、出入参格式和内容描述。这是 OpenAPI 规范中文版的&lt;a href=&#34;https://openapi.apifox.cn/&#34;&gt;文档地址&lt;/a&gt;。Apifox、Postman 等接口管理工具对接口的定义也是以这个规范进行存储的。我们可以通过这个&lt;a href=&#34;https://editor.swagger.io/&#34;&gt;地址&lt;/a&gt;很直观的观察一份 OpenAPI 规范的接口数据是什么样的。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>There and back again</title>
-				<link>https://www.orechou.com/posts/2023/48-there-and-back-again/</link>
+				<link>https://blog.orechou.com/posts/2023/48-there-and-back-again/</link>
 				<pubDate>Wed, 23 Aug 2023 23:30:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/48-there-and-back-again/</guid>
+				<guid>https://blog.orechou.com/posts/2023/48-there-and-back-again/</guid>
 				<description>&lt;p&gt;我从小生活在重庆的一个边陲小县城里，读初中之前是在县里的一个镇上，上了初中到了县城，读大学就到了市里。在镇上的那十多年我活动的范围并不大，小的时候受我妈管束比较多，很多事情不让去做，现在那个镇子到底有几条街我也回忆不起来了。在县城读书的那几年倒是自由了不少，那时候对游戏厅和网吧如数家珍，觉得到网吧里面打游戏是最快乐的事情，如果还有余钱买一瓶可乐就是王炸。那个时候人不大，没有养成自己的价值观、世界观，对自己喜欢的就更进一步探索，对自己不喜欢的就主动回避。好笑的事情是，初中看到有些同学抽烟，在某个学期开学前一天我就买了一包烟体验体验，一个人坐在客厅里面一根接着一根炫完了一包，觉得索然无味，然后到现在也就从不抽烟了。初高中我的学习一直不好，年级中下游徘徊。那时候更多的心思在玩上面，父亲本打算我考个二本读书就算了，后面我也没想到上了本市的一个 985。到现在我记不起在教室里学习的那些画面，但对每次在 PS2 游戏厅出来后，发现自行车轮胎被人放完气的抓狂历历在目。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【DevOps】使用 Docker 搭建 MySQL 主从复制架构</title>
-				<link>https://www.orechou.com/posts/2023/mysql-master-slave-practice/</link>
+				<link>https://blog.orechou.com/posts/2023/mysql-master-slave-practice/</link>
 				<pubDate>Wed, 28 Jun 2023 18:30:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/mysql-master-slave-practice/</guid>
+				<guid>https://blog.orechou.com/posts/2023/mysql-master-slave-practice/</guid>
 				<description>&lt;p&gt;这篇文章介绍一下如何使用 Docker 搭建 MySQL 主从复制架构，文中的架构中包含一个主节点 master，一个从节点 slave。&lt;/p&gt;&#xA;&lt;h1 id=&#34;创建-docker-网络&#34;&gt;创建 docker 网络&lt;/h1&gt;&#xA;&lt;p&gt;在 Docker 中，容器之间如果需要可以相互访问，那么你需要把这些容器添加到同一个 Docker 网络中。创建一个叫 mysql-net 的 Docker 网络，命令如下：&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【DevOps】使用 Grafana 和 Prometheus 做服务监控</title>
-				<link>https://www.orechou.com/posts/2023/grafana-prometheus-practice/</link>
+				<link>https://blog.orechou.com/posts/2023/grafana-prometheus-practice/</link>
 				<pubDate>Tue, 27 Jun 2023 15:45:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/grafana-prometheus-practice/</guid>
+				<guid>https://blog.orechou.com/posts/2023/grafana-prometheus-practice/</guid>
 				<description>&lt;p&gt;最近需要对自己的一些服务做监控，于是想要动手实践使用一下 Grafana 和 Prometheus。这篇文章就主要介绍搭建 Grafana 和 Prometheus 对 MySQL 做监控的过程。&lt;/p&gt;&#xA;&lt;h1 id=&#34;工具介绍&#34;&gt;工具介绍&lt;/h1&gt;&#xA;&lt;p&gt;Prometheus 是一个开源的系统监控和警报工具包，由 SoundCloud 启动。它的设计目标是对大规模的服务容器和微服务体系结构提供稳健的可靠性和实时的度量。Prometheus 提供了多种数据收集机制，包括通过 HTTP 拉取目标应用程序暴露的 metrics，通过服务发现或者静态配置去发现新的目标，或者接受推送的时间序列数据。Prometheus 还提供了一种灵活的查询语言（PromQL），以便在其数据上进行切片和切块，生成聚合，预测等操作。&#xA;Prometheus 服务器以一个独立的服务器形式运行，它从被配置的位置定期拉取度量数据，将数据存储在它的时间序列数据库中，并运行定义的警报规则以生成新的警报。它的核心组件是一个多维数据模型和一套灵活的查询语言。在数据收集方面，它主要采用了一种拉模式的设计，也支持推模式的数据收集。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【观影】《The Flash》</title>
-				<link>https://www.orechou.com/posts/2023/the-flash/</link>
+				<link>https://blog.orechou.com/posts/2023/the-flash/</link>
 				<pubDate>Sun, 18 Jun 2023 23:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/the-flash/</guid>
+				<guid>https://blog.orechou.com/posts/2023/the-flash/</guid>
 				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Run, Barry, Run.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&#xA;&#xA;&#xA;  &lt;figure class=&#34;content-figure&#34;&gt;&#xA;    &lt;a href=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/flash.jpeg&#34; data-lightbox&gt;&lt;img src=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/flash.jpeg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/a&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&lt;p&gt;最终 DCEU 来到了它的完结，《The Flash》划上了最后的句号。一直以来 DCEU 超级英雄电影，跟 Marvel 电影一路爽不一样的地方，它在基于漫画背景故事下有一致的风格基调。《Man of Steel》、《Batman v Superman: Dawn of Justice》、《Zack Snyder&amp;rsquo;s Justice League》三部电影，从 14 年到 21 年，一路坎坷。但我认为是非常好的正义联盟系列漫改电影，故事清晰、人物立体。但扎导的退出，整个故事没法延续最后的高潮。但值得庆幸的是《The Flash》给了一个不错的告别。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【AI 赋能小日常】使用 ChatGPT 辅助编程</title>
-				<link>https://www.orechou.com/posts/2023/use-chatgpt-program/</link>
+				<link>https://blog.orechou.com/posts/2023/use-chatgpt-program/</link>
 				<pubDate>Wed, 14 Jun 2023 18:30:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/use-chatgpt-program/</guid>
+				<guid>https://blog.orechou.com/posts/2023/use-chatgpt-program/</guid>
 				<description>&lt;p&gt;最近半导体和 AI 概念股狂涨，在二级市场没有搭上这趟车的我坐不住了。不敢追高的我只能写一写博客来缓解郁闷的心情。这篇文章是我作为程序员，介绍一下日常工作里，如何使用 ChatGPT 简化我的工作。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>JUC 工具：LockSupport</title>
-				<link>https://www.orechou.com/posts/2023/juc-tools-locksupport/</link>
+				<link>https://blog.orechou.com/posts/2023/juc-tools-locksupport/</link>
 				<pubDate>Fri, 09 Jun 2023 17:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/juc-tools-locksupport/</guid>
+				<guid>https://blog.orechou.com/posts/2023/juc-tools-locksupport/</guid>
 				<description>&lt;h1 id=&#34;简介&#34;&gt;简介&lt;/h1&gt;&#xA;&lt;p&gt;&lt;code&gt;LockSupport&lt;/code&gt; 是 Java 并发工具包 &lt;code&gt;java.util.concurrent&lt;/code&gt; 中的一个用于创建锁和其他同步类的基本线程阻塞原语。&lt;code&gt;LockSupport&lt;/code&gt; 提供了 &lt;code&gt;park()&lt;/code&gt; 和 &lt;code&gt;unpark()&lt;/code&gt; 方法来停止和恢复线程。这些方法比低级的 &lt;code&gt;wait/notify&lt;/code&gt; 和 &lt;code&gt;notifyAll&lt;/code&gt; 方法更容易使用，并且与 &lt;code&gt;java.util.concurrent&lt;/code&gt; 的高级同步工具更好地互相配合。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Kafka 消息大量积压的一些总结</title>
-				<link>https://www.orechou.com/posts/2023/kafka-%E6%B6%88%E6%81%AF%E5%A4%A7%E9%87%8F%E7%A7%AF%E5%8E%8B%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%BB%E7%BB%93/</link>
+				<link>https://blog.orechou.com/posts/2023/kafka-%E6%B6%88%E6%81%AF%E5%A4%A7%E9%87%8F%E7%A7%AF%E5%8E%8B%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%BB%E7%BB%93/</link>
 				<pubDate>Sat, 03 Jun 2023 16:30:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/kafka-%E6%B6%88%E6%81%AF%E5%A4%A7%E9%87%8F%E7%A7%AF%E5%8E%8B%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%BB%E7%BB%93/</guid>
+				<guid>https://blog.orechou.com/posts/2023/kafka-%E6%B6%88%E6%81%AF%E5%A4%A7%E9%87%8F%E7%A7%AF%E5%8E%8B%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%BB%E7%BB%93/</guid>
 				<description>&lt;p&gt;本文主要总结一些 Kafka 作为消息队列使用时，当线上出现消息大量积压后的处理方法以及平时使用时应该注意的点。一般从三个方向排查分析问题，消费者的问题、分区设计的问题和网络问题。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>何时退休（一）：先做一个财务自由计划</title>
-				<link>https://www.orechou.com/posts/2023/%E4%BD%95%E6%97%B6%E9%80%80%E4%BC%91%E4%B8%80%E5%85%88%E5%81%9A%E4%B8%80%E4%B8%AA%E8%B4%A2%E5%8A%A1%E8%87%AA%E7%94%B1%E8%AE%A1%E5%88%92/</link>
+				<link>https://blog.orechou.com/posts/2023/%E4%BD%95%E6%97%B6%E9%80%80%E4%BC%91%E4%B8%80%E5%85%88%E5%81%9A%E4%B8%80%E4%B8%AA%E8%B4%A2%E5%8A%A1%E8%87%AA%E7%94%B1%E8%AE%A1%E5%88%92/</link>
 				<pubDate>Sun, 16 Apr 2023 23:30:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/%E4%BD%95%E6%97%B6%E9%80%80%E4%BC%91%E4%B8%80%E5%85%88%E5%81%9A%E4%B8%80%E4%B8%AA%E8%B4%A2%E5%8A%A1%E8%87%AA%E7%94%B1%E8%AE%A1%E5%88%92/</guid>
+				<guid>https://blog.orechou.com/posts/2023/%E4%BD%95%E6%97%B6%E9%80%80%E4%BC%91%E4%B8%80%E5%85%88%E5%81%9A%E4%B8%80%E4%B8%AA%E8%B4%A2%E5%8A%A1%E8%87%AA%E7%94%B1%E8%AE%A1%E5%88%92/</guid>
 				<description>&lt;figure class=&#34;content-figure&#34;&gt;&#xA;    &lt;a href=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/The_Shawshank_Redemption_01.jpeg&#34; data-lightbox&gt;&lt;img src=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/The_Shawshank_Redemption_01.jpeg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/a&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;I think it the excitement only a free man can feel, a free man at the start of a long journey whose conclusion is uncertain. I hope the Pacific is as blue as it has been in my dreams.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;人生这趟旅途，如果提早确定自己的目标、做好有用的计划，就会有更多的时间、精力来享受自己的人生。而在当下，很多人因为钱的问题走在自己不喜欢的路途上。我父辈的这一代，大部分人从事教师和医生的职业，在一个县城工作或奉献了自己大部分的人生。他们的思想更加关注工作的稳定、收入的高低、福利的好坏，关注绩效工资、关注退休金等等。我从小接受的教育是搞好成绩，考个大学，当个白领。我很自然地就这样做了，但实际上工作的越久，人生的多样性越单一。具体的，工资越高，债务越高；年龄越大，压力越大。久而久之就会为了金钱的事情妥协，做一些不喜欢的事情。每个行业高速发展的福利期过去了，按部就班的工作也能搭上一辆车，驶向财务自由的机率也变低了。所以何时退休，如何摆脱不想做的事情，先做一个财务自由计划是关键的第一步。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>投资季度总结（2023Q1）</title>
-				<link>https://www.orechou.com/posts/2023/%E6%8A%95%E8%B5%84%E5%AD%A3%E5%BA%A6%E6%80%BB%E7%BB%93_2023q1_/</link>
+				<link>https://blog.orechou.com/posts/2023/%E6%8A%95%E8%B5%84%E5%AD%A3%E5%BA%A6%E6%80%BB%E7%BB%93_2023q1_/</link>
 				<pubDate>Sat, 01 Apr 2023 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/%E6%8A%95%E8%B5%84%E5%AD%A3%E5%BA%A6%E6%80%BB%E7%BB%93_2023q1_/</guid>
+				<guid>https://blog.orechou.com/posts/2023/%E6%8A%95%E8%B5%84%E5%AD%A3%E5%BA%A6%E6%80%BB%E7%BB%93_2023q1_/</guid>
 				<description>&lt;figure class=&#34;content-figure&#34;&gt;&#xA;    &lt;a href=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/the_big_short.jpeg&#34; data-lightbox&gt;&lt;img src=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/the_big_short.jpeg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/a&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&lt;h1 id=&#34;投资&#34;&gt;投资？&lt;/h1&gt;&#xA;&lt;p&gt;人投入社会生产获取到金钱收入后，都会接触到投资、理财，不管是主动驱使还是朋友诱发，都会去想一个怎么用钱去生钱的问题。大部分人所参与到社会生产是充当劳动力的角色，依托于机构或公司，上班领取薪水。如果停止社会活动，或者经济环境变化，对个人的影响很大。所以扩展一些投资收入做一些财务管理是很必要的事情。本文中的投资指的是股票及衍生品的投资，而理财则是指对财产债务的管理。&#xA;在格雷厄姆的著作《聪明的投资者》中说明，“投资就是以深入分析为基础，确保本金的安全，并获得适当的回报。 而投机则是完全试图从市场价格波动中牟利“。区分一个人是在投资还是投机很简单：1. 有无确保保证本金安全的意识和措施；2. 有无对所参与的市场活动有相应研究及行动的准则。投资者也分为两种，保守型和进取型。保守型的主要目的是保证资产不贬值，进取型的目的是在市场中获取更多的收益。&#xA;关于鸡蛋要不要放在同一个篮子里面，这其实是一个风险控制的问题，对于入门者你不知道哪种投资市场适合你，那么将资金分散到不同的投资市场上是降低风险的方式。当你在市场中交够了学费，对于市场及其规则有了更多的了解，那么就可以多承担一些风险获取更高的收益。&#xA;在参与投资、投机的前期，我将资金分成多份，分别参与到国内基金、A 股、港股、美股还有数字货币中。当时美其名曰资产配置，盲拍一个目标是跑赢通胀。但实际上无论是进入的时机，还是后续的操作都是不正确的，所以去年才基本回本。亏钱并没有助长我的赌徒心理，在交学费期间我是保守型的，不愿意将风险扩大。所以从 21 年到 22 年这两年基本是一个学习期，学习经典的书籍、学习别人的投资理念。期间看了很多书，比如入门的&lt;a href=&#34;https://book.douban.com/subject/1033778/&#34;&gt;《穷爸爸，富爸爸》&lt;/a&gt;、&lt;a href=&#34;https://book.douban.com/subject/35157448/&#34;&gt;《工薪族财务自由说明书》&lt;/a&gt;，经典的&lt;a href=&#34;https://book.douban.com/subject/26752026/&#34;&gt;《聪明的投资者》&lt;/a&gt;、&lt;a href=&#34;https://book.douban.com/subject/34820405/&#34;&gt;《证券分析》&lt;/a&gt;，技战术的&lt;a href=&#34;https://book.douban.com/subject/35375454/&#34;&gt;《高胜率期权交易心法》&lt;/a&gt;，人物传记的 &lt;a href=&#34;https://book.douban.com/subject/6974582/&#34;&gt;《股票作手回忆录》&lt;/a&gt;等。现在越来越确信的两点是：1. 财富是认知的变现；2. 不读书不可怕，只读一两本书很可怕。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【Cyber Weekly】No.7 Kanata Haluka</title>
-				<link>https://www.orechou.com/posts/2023/no.7-kanata-haluka/</link>
+				<link>https://blog.orechou.com/posts/2023/no.7-kanata-haluka/</link>
 				<pubDate>Sun, 26 Mar 2023 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/no.7-kanata-haluka/</guid>
+				<guid>https://blog.orechou.com/posts/2023/no.7-kanata-haluka/</guid>
 				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;歌词：&#xA;君の笑い方はなぜか優しさに似てた&#xA;君の歌い方は今日の夕立に見えた&#xA;何千年後の人類が何をしているかより&#xA;まだ誰も知らない顔で 笑う君を見たい&#xA;僕にはない 僕にはないものでできてる&lt;br&gt;&#xA;君がこの僕を形作ってる&lt;br&gt;&#xA;枯れるほど君の名前叫んだら&lt;br&gt;&#xA;君に届くなら今叫ぶよ&#xA;翻译：&#xA;你的笑声仿佛温柔亲切&#xA;你的歌声如今天的夕雨&#xA;比起几千年后人类将做什么&#xA;我更想看见你用一个仍未知晓的笑容&#xA;我没有的东西，是你所拥有的&#xA;你塑造着我的样子&#xA;如果我高声呼喊你的名字到枯竭&#xA;只要你能听到，我现在就会呼喊&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【Cyber Weekly】No.6 Suzume</title>
-				<link>https://www.orechou.com/posts/2023/no.6-suzume/</link>
+				<link>https://blog.orechou.com/posts/2023/no.6-suzume/</link>
 				<pubDate>Sun, 19 Mar 2023 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/no.6-suzume/</guid>
+				<guid>https://blog.orechou.com/posts/2023/no.6-suzume/</guid>
 				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;《Suzume》是新海诚的第 8 部电影，中文名是《铃芽之旅》，国内将在本月的 24 号引进上映。本周在 Apple Music 上一直循环该电影歌词（电影在日本去年年底已上映），仍旧是 RADWIMPS 乐队的词曲。自 16 年看完那部《Your Name.》后，新海诚的电影我都看了一遍、某些电影看过多遍，我喜欢电影里面那些很美的画面，也很喜欢搭配的电影配乐。这几年对日文歌曲有很大的偏爱，虽然我并不听得懂歌词，只听得出情绪。希望在我心未老去之前，去一趟日本感触一下电影里面的那些画面。&#xA;&#xA;&#xA;&#xA;  &lt;img src=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/Suzume.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; data-inline-image&gt;&#xA;&#xA;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【Cyber Weekly】No.5 The Curious Case of Benjamin Button</title>
-				<link>https://www.orechou.com/posts/2023/no.5-the-curious-case-of-benjamin-button/</link>
+				<link>https://blog.orechou.com/posts/2023/no.5-the-curious-case-of-benjamin-button/</link>
 				<pubDate>Sun, 05 Mar 2023 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/no.5-the-curious-case-of-benjamin-button/</guid>
+				<guid>https://blog.orechou.com/posts/2023/no.5-the-curious-case-of-benjamin-button/</guid>
 				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;You could be mad as a mad dog at the way things went, you can swear and curse the fates, but when it comes to the end, you have to let go.&#xA;&#xA;&#xA;&#xA;  &lt;img src=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/The%20Curious%20Case%20of%20Benjamin%20Button.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; data-inline-image&gt;&#xA;&#xA;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h1 id=&#34;资源&#34;&gt;资源&lt;/h1&gt;&#xA;&lt;h2 id=&#34;filmgrab&#34;&gt;FilmGrab&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://film-grab.com/&#34;&gt;[FILMGRAB]&lt;/a&gt;&#xA;免费电影截图网站，本期文章的截图即来自此网站。&lt;/p&gt;&#xA;&lt;h2 id=&#34;planetscale&#34;&gt;PlanetScale&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://planetscale.com/&#34;&gt;PlanetScale: The world’s most advanced database platform&lt;/a&gt;&#xA;数据库云服务。提供免费套餐，5GB 存储容量。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>读《卓有成效的工程师》</title>
-				<link>https://www.orechou.com/posts/2023/the-effective-engineer/</link>
+				<link>https://blog.orechou.com/posts/2023/the-effective-engineer/</link>
 				<pubDate>Sat, 18 Feb 2023 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/the-effective-engineer/</guid>
+				<guid>https://blog.orechou.com/posts/2023/the-effective-engineer/</guid>
 				<description>本书总结出一个强大的框架——杠杆率，用来推断、分析工作的有效性与影响力，包含了一系列可落地且经过验证的策略作为框架的补充，读者可以立即应用这些策略来提高工作成效。全书分为三个部分，第一部分从提高成效的思维模式切入，第二部分深入探讨持续提升执行力并取得工作进展的关键策略，在第三部分作者转换角度，阐述了创造长期价值的方法。</description>
 			</item>
 			<item>
 				<title>Bcrypt 加密算法详解</title>
-				<link>https://www.orechou.com/posts/2023/bcrypt-%E5%8A%A0%E5%AF%86%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3/</link>
+				<link>https://blog.orechou.com/posts/2023/bcrypt-%E5%8A%A0%E5%AF%86%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3/</link>
 				<pubDate>Sun, 12 Feb 2023 18:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/bcrypt-%E5%8A%A0%E5%AF%86%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3/</guid>
+				<guid>https://blog.orechou.com/posts/2023/bcrypt-%E5%8A%A0%E5%AF%86%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3/</guid>
 				<description>&lt;p&gt;最近在回顾中台系统的用户权限设计，在用户密码落库这块使用了 Bcrypt 算法来保证安全性，这篇文章是对该算法的一个详细介绍。&lt;/p&gt;&#xA;&lt;h2 id=&#34;什么是-bcrypt-加密算法&#34;&gt;什么是 Bcrypt 加密算法&lt;/h2&gt;&#xA;&lt;p&gt;Bcrypt 是一种密码哈希函数，用于加密用户密码。它是一种强大且安全的算法，用于存储用户密码，并在用户登录时进行验证。&#xA;Bcrypt 算法使用了 Blowfish 加密算法，它在对用户密码进行加密时需要一个随机的盐值，这样就可以避免暴力破解。此外，Bcrypt 算法还具有慢哈希的特性，即在加密过程中使用的复杂度可以通过 cost 参数来控制，从而使用户的密码更加安全。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>关于 PriorityOrdered 和 Ordered 的使用</title>
-				<link>https://www.orechou.com/posts/2023/%E5%85%B3%E4%BA%8E-priorityordered-%E5%92%8C-ordered-%E7%9A%84%E4%BD%BF%E7%94%A8/</link>
+				<link>https://blog.orechou.com/posts/2023/%E5%85%B3%E4%BA%8E-priorityordered-%E5%92%8C-ordered-%E7%9A%84%E4%BD%BF%E7%94%A8/</link>
 				<pubDate>Thu, 09 Feb 2023 23:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/%E5%85%B3%E4%BA%8E-priorityordered-%E5%92%8C-ordered-%E7%9A%84%E4%BD%BF%E7%94%A8/</guid>
+				<guid>https://blog.orechou.com/posts/2023/%E5%85%B3%E4%BA%8E-priorityordered-%E5%92%8C-ordered-%E7%9A%84%E4%BD%BF%E7%94%A8/</guid>
 				<description>&lt;h2 id=&#34;背景&#34;&gt;背景&lt;/h2&gt;&#xA;&lt;p&gt;在调试某个 Springboot 项目业务代码的时候发现了一个现象：Bean 通过实现 Ordered 或 PriorityOrdered 接口来定义优先级，然后用 AnnotationAwareOrderComparator 对些 Bean 进行排序的时候，其顺序并没有按照 order 的大小进行排序。相关的代码如下：&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【Cyber Weekly】No.4 Do not go gentle into that good night</title>
-				<link>https://www.orechou.com/posts/2023/no.4-do-not-go-gentle-into-that-good-night/</link>
+				<link>https://blog.orechou.com/posts/2023/no.4-do-not-go-gentle-into-that-good-night/</link>
 				<pubDate>Sun, 05 Feb 2023 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/no.4-do-not-go-gentle-into-that-good-night/</guid>
+				<guid>https://blog.orechou.com/posts/2023/no.4-do-not-go-gentle-into-that-good-night/</guid>
 				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;本周看了很多科幻影视剧，其实也就是《流浪地球2》和《三体》啦，所以本周的图片我将使用《星际穿越》的截图。[Doge]&#xA;Do not go gentle into that good night.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&#xA;&#xA;&#xA;  &lt;figure class=&#34;content-figure&#34;&gt;&#xA;    &lt;a href=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/no4_Interstellar.jpeg&#34; data-lightbox&gt;&lt;img src=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/no4_Interstellar.jpeg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/a&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&lt;h2 id=&#34;资源&#34;&gt;资源&lt;/h2&gt;&#xA;&lt;h3 id=&#34;开源项目归类网站&#34;&gt;开源项目归类网站&lt;/h3&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://awesomeopensource.com/&#34;&gt;Find Open Source&lt;/a&gt;&#xA;该网站收录了 Github 上众多有价值的开源项目。可以按目录查找。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【效率】关于记录的工具及流程</title>
-				<link>https://www.orechou.com/posts/2023/%E5%85%B3%E4%BA%8E%E8%AE%B0%E5%BD%95%E7%9A%84%E5%B7%A5%E5%85%B7%E5%8F%8A%E6%B5%81%E7%A8%8B/</link>
+				<link>https://blog.orechou.com/posts/2023/%E5%85%B3%E4%BA%8E%E8%AE%B0%E5%BD%95%E7%9A%84%E5%B7%A5%E5%85%B7%E5%8F%8A%E6%B5%81%E7%A8%8B/</link>
 				<pubDate>Wed, 25 Jan 2023 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/%E5%85%B3%E4%BA%8E%E8%AE%B0%E5%BD%95%E7%9A%84%E5%B7%A5%E5%85%B7%E5%8F%8A%E6%B5%81%E7%A8%8B/</guid>
+				<guid>https://blog.orechou.com/posts/2023/%E5%85%B3%E4%BA%8E%E8%AE%B0%E5%BD%95%E7%9A%84%E5%B7%A5%E5%85%B7%E5%8F%8A%E6%B5%81%E7%A8%8B/</guid>
 				<description>&lt;p&gt;一直以来我对知识的整理记录主要以摘录为主，久而久之发现其检索和提取的十分不方便，发展到最后就是很难坚持。所以我也有看一些关于写作、知识管理、工具推荐的书籍和文章。启发最大的两本书是《卡片笔记写作法》和《写作这回事：创作生涯回忆录》，前者让我学习到一种知识的收集整理方法，后者让我找到一种坚持写作记录的信念。算是找到了一套比较符合我自己的工具和流程。现总结如下，因为自身是 Apple 生态的用户，所以工具的选择主要是考虑到跨设备，其次再考虑跨平台。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【Cyber Weekly】No.3 There and back again</title>
-				<link>https://www.orechou.com/posts/2023/no.3-there-and-back-again/</link>
+				<link>https://blog.orechou.com/posts/2023/no.3-there-and-back-again/</link>
 				<pubDate>Sun, 22 Jan 2023 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/no.3-there-and-back-again/</guid>
+				<guid>https://blog.orechou.com/posts/2023/no.3-there-and-back-again/</guid>
 				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Cyber weekly 收录本人获取到的 Crypto、Backend &amp;amp; Mobile 相关资讯、技术，另外夹杂一些生活记录。&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;&#xA;&#xA;&#xA;  &lt;img src=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/no3_pikachu_tyche.JPG&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; data-inline-image&gt;&#xA;&#xA;&#xA;有几周没有更新了，得了新冠之后恢复身体调整了比较久的时间，后面家里也有些事情就搁置了。现在春节前后也有点时间，就抽时间来续上。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【生活】2023 年 OKR</title>
-				<link>https://www.orechou.com/posts/2023/2023-%E5%B9%B4-okr/</link>
+				<link>https://blog.orechou.com/posts/2023/2023-%E5%B9%B4-okr/</link>
 				<pubDate>Thu, 19 Jan 2023 12:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/2023-%E5%B9%B4-okr/</guid>
+				<guid>https://blog.orechou.com/posts/2023/2023-%E5%B9%B4-okr/</guid>
 				<description>&lt;p&gt;今年的 OKR 如下，年底 review：&lt;/p&gt;&#xA;&lt;h1 id=&#34;家庭&#34;&gt;家庭&lt;/h1&gt;&#xA;&lt;p&gt;okr1: 陪伴妻子和女儿成长 ，记录家人在一起、女儿成长的瞬间&#xA;okr2: 定期给父母视频通话，频率由每月一次提高到每月两次&#xA;okr3: 协助妻子确定其未来的职业方向&#xA;okr4: 装修好在重庆的房子&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【Cyber Weekly】No.2 Red dead Redemption</title>
-				<link>https://www.orechou.com/posts/2022/no.2-red-dead-redemption/</link>
+				<link>https://blog.orechou.com/posts/2022/no.2-red-dead-redemption/</link>
 				<pubDate>Sun, 11 Dec 2022 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2022/no.2-red-dead-redemption/</guid>
+				<guid>https://blog.orechou.com/posts/2022/no.2-red-dead-redemption/</guid>
 				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Cyber weekly 收录本人获取到的 Crypto、Backend &amp;amp; Mobile 相关资讯、技术，另外夹杂一些生活碎嘴。&#xA;&#xA;&#xA;&#xA;  &lt;img src=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/no2_red_read_%20redemption.JPG&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; data-inline-image&gt;&#xA;&#xA;&#xA;&amp;ldquo;Cruel cruel world, must I go on? Cruel cruel world, I&amp;rsquo;m moving on.&amp;rdquo;&#xA;本周事情较多。天气和疫情放开的原因，周末也没有出门，待在家里空了刷 RDR2 二周目。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【Cyber Weekly】No.1 The Shining</title>
-				<link>https://www.orechou.com/posts/2022/no.1-the-shining/</link>
+				<link>https://blog.orechou.com/posts/2022/no.1-the-shining/</link>
 				<pubDate>Sun, 04 Dec 2022 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2022/no.1-the-shining/</guid>
+				<guid>https://blog.orechou.com/posts/2022/no.1-the-shining/</guid>
 				<description>&lt;p&gt;&lt;code&gt;Cyber weekly 收录本人获取到的 Crypto、Backend &amp;amp; Mobile 相关资讯、技术，另外夹杂一些生活碎嘴。&lt;/code&gt;&#xA;&#xA;&#xA;&#xA;  &lt;img src=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/sz_city_night.jpeg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; data-inline-image&gt;&#xA;&#xA;&#xA;All work and no play makes Jack a dull boy.&#xA;图摄于深圳高新园。上班，下班，是打工人的日常。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>读《被讨厌的勇气：&#34;自我启发之父&#34;阿德勒的哲学课&#34;》</title>
-				<link>https://www.orechou.com/posts/2022/the-courage-to-be-disliked/</link>
+				<link>https://blog.orechou.com/posts/2022/the-courage-to-be-disliked/</link>
 				<pubDate>Sat, 13 Aug 2022 00:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2022/the-courage-to-be-disliked/</guid>
+				<guid>https://blog.orechou.com/posts/2022/the-courage-to-be-disliked/</guid>
 				<description>「被讨厌的勇气」并不是要去吸引被讨厌的负向能量，而是，如果这是我生命想绽放出最美的光彩，那么，即有被讨厌的可能，我都要用自己的双手双脚往那里走去。」「因为拥有了被讨厌的勇气，于是有了真正幸福的可能。」</description>
 			</item>
 			<item>
 				<title>【生活】手机应用安装 &amp; 使用指南</title>
-				<link>https://www.orechou.com/posts/2022/%E6%89%8B%E6%9C%BA%E5%BA%94%E7%94%A8%E5%AE%89%E8%A3%85--%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/</link>
+				<link>https://blog.orechou.com/posts/2022/%E6%89%8B%E6%9C%BA%E5%BA%94%E7%94%A8%E5%AE%89%E8%A3%85--%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/</link>
 				<pubDate>Sun, 05 Jun 2022 00:20:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2022/%E6%89%8B%E6%9C%BA%E5%BA%94%E7%94%A8%E5%AE%89%E8%A3%85--%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/</guid>
+				<guid>https://blog.orechou.com/posts/2022/%E6%89%8B%E6%9C%BA%E5%BA%94%E7%94%A8%E5%AE%89%E8%A3%85--%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/</guid>
 				<description>&lt;p&gt;如今的世界，手机已经属于出行、工作、娱乐、生活所必不可缺少的设备。各种应用软件，例如知乎、抖音、淘宝等占据了人生的大部分时间。我作为电子产品的重度用户，在每天与电子设备的接触过程中，不仅耗费了大量的时间、也让身体出现一些问题。鉴于此，我决定优化手机应用软件的安装、使用，将手机的娱乐属性剔除，降低一些无效时间的消耗。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>自定义 Spring Security 鉴权</title>
-				<link>https://www.orechou.com/posts/2022/java_%E8%87%AA%E5%AE%9A%E4%B9%89-spring-security-%E9%89%B4%E6%9D%83/</link>
+				<link>https://blog.orechou.com/posts/2022/java_%E8%87%AA%E5%AE%9A%E4%B9%89-spring-security-%E9%89%B4%E6%9D%83/</link>
 				<pubDate>Wed, 01 Jun 2022 17:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2022/java_%E8%87%AA%E5%AE%9A%E4%B9%89-spring-security-%E9%89%B4%E6%9D%83/</guid>
+				<guid>https://blog.orechou.com/posts/2022/java_%E8%87%AA%E5%AE%9A%E4%B9%89-spring-security-%E9%89%B4%E6%9D%83/</guid>
 				<description>&lt;h1 id=&#34;背景&#34;&gt;背景&lt;/h1&gt;&#xA;&lt;p&gt;当我们使用 Spring 技术栈搭建单体的系统或服务时，若系统涉及到登录鉴权等功能，一般会使用 SpringSecurity 搭配一个 RBAC 的权限模型，很容易实现一套 OAuth2 鉴权、授权的流程。&#xA;随着业务扩展，单体的服务作为一个微服务并入一个大的系统之后。我们为保证其他业务能够调用该单体服务，但是又无法让其他系统来使用该服务已有鉴权，从而引入其他微服务都用基础的鉴权服务。根据业务场景的区分，当单体服务内部使用的时候走 SpringSecurity 的鉴权，单体服务外部调用的时候使用基础鉴权服务鉴权。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【资源】Batcave Resources 第一期</title>
-				<link>https://www.orechou.com/posts/2022/%E7%BD%91%E7%BB%9C%E8%B5%84%E6%BA%90/</link>
+				<link>https://blog.orechou.com/posts/2022/%E7%BD%91%E7%BB%9C%E8%B5%84%E6%BA%90/</link>
 				<pubDate>Fri, 13 May 2022 23:40:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2022/%E7%BD%91%E7%BB%9C%E8%B5%84%E6%BA%90/</guid>
+				<guid>https://blog.orechou.com/posts/2022/%E7%BD%91%E7%BB%9C%E8%B5%84%E6%BA%90/</guid>
 				<description>&lt;p&gt;下面记录一些平时收录的一些资源。&lt;/p&gt;&#xA;&lt;h2 id=&#34;资源站&#34;&gt;资源站&lt;/h2&gt;&#xA;&lt;p&gt;[1]&lt;a href=&#34;https://zh.jp1lib.org/&#34;&gt;Z-Library&lt;/a&gt;: 全球最大的数字图书馆&#xA;目前对于数字书籍，已经弃坑了 kindle 、微信读书等一众硬软件。目前使用 epub 格式电子书 + iBooks + iCloud，可以在 iPhone、iPad 和 mac 上无缝切换，同步阅读记录、进度。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【歌曲】Deadman&#39;s Gun &amp;&amp; That&#39;s The Way It Is</title>
-				<link>https://www.orechou.com/posts/2022/deadmans-gun/</link>
+				<link>https://blog.orechou.com/posts/2022/deadmans-gun/</link>
 				<pubDate>Thu, 28 Apr 2022 00:25:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2022/deadmans-gun/</guid>
+				<guid>https://blog.orechou.com/posts/2022/deadmans-gun/</guid>
 				<description>&lt;p&gt;成长道路是比较痛苦的，从青年一路走过来，自己的棱角被磨圆，没有了以往的神气。&#xA;往往在深夜的时候，想起曾经那些喜欢的英雄，都已过去，都已逝去。&#xA;而我才后知后觉，忘了告别。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【生活】EDC 清单</title>
-				<link>https://www.orechou.com/posts/2022/edc-%E6%B8%85%E5%8D%95/</link>
+				<link>https://blog.orechou.com/posts/2022/edc-%E6%B8%85%E5%8D%95/</link>
 				<pubDate>Tue, 12 Apr 2022 23:40:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2022/edc-%E6%B8%85%E5%8D%95/</guid>
+				<guid>https://blog.orechou.com/posts/2022/edc-%E6%B8%85%E5%8D%95/</guid>
 				<description>&lt;p&gt;EDC means everyday carry，即是每日通勤携带的物件。之前看过一本书《只过必要生活》，里面有一个建议是将你每天会用到的物品都放到通勤背包中每天携带。这篇博文就是整理我如今每天必用、必带的物品。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>使用 SwiftUI 在地图中绘制坐标轨迹</title>
-				<link>https://www.orechou.com/posts/2022/%E4%BD%BF%E7%94%A8-swiftui-%E5%9C%A8%E5%9C%B0%E5%9B%BE%E4%B8%AD%E7%BB%98%E5%88%B6%E5%9D%90%E6%A0%87%E8%BD%A8%E8%BF%B9/</link>
+				<link>https://blog.orechou.com/posts/2022/%E4%BD%BF%E7%94%A8-swiftui-%E5%9C%A8%E5%9C%B0%E5%9B%BE%E4%B8%AD%E7%BB%98%E5%88%B6%E5%9D%90%E6%A0%87%E8%BD%A8%E8%BF%B9/</link>
 				<pubDate>Sun, 27 Mar 2022 17:43:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2022/%E4%BD%BF%E7%94%A8-swiftui-%E5%9C%A8%E5%9C%B0%E5%9B%BE%E4%B8%AD%E7%BB%98%E5%88%B6%E5%9D%90%E6%A0%87%E8%BD%A8%E8%BF%B9/</guid>
+				<guid>https://blog.orechou.com/posts/2022/%E4%BD%BF%E7%94%A8-swiftui-%E5%9C%A8%E5%9C%B0%E5%9B%BE%E4%B8%AD%E7%BB%98%E5%88%B6%E5%9D%90%E6%A0%87%E8%BD%A8%E8%BF%B9/</guid>
 				<description>&lt;p&gt;一直有想做属于自己的 App 的想法，零零散散地有学习一些内容，现在决定开启一个记录学习过程的系列博文，以此来巩固自己所学到的 iOS 开发知识和激励自己把第一个 App 实现出来。&#xA;脑海中一直有个做地图类应用的想法，本科做移动轨迹相关的毕业设计。此类应用主要包括地图（Map）、坐标点（Location）、绘制轨迹（Polyline）几个要素。这篇博文将会使用 SwiftUI 在地图上连接坐标点绘制出轨迹。GPS 坐标数据可以在 &lt;a href=&#34;https://www.microsoft.com/en-us/download/confirmation.aspx?id=52367&#34;&gt;microsoft&lt;/a&gt; 上下载。效果如下：&#xA;&#xA;&#xA;&#xA;  &lt;img src=&#34;https://raw.githubusercontent.com/OreChou/PicBed/main/img/polyline_demo.png&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; data-inline-image&gt;&#xA;&#xA;&#xA;首先创建一个 SwiftUI 工程的项目，项目的文件组织如下：&#xA;&#xA;&#xA;&#xA;  &lt;img src=&#34;https://raw.githubusercontent.com/OreChou/PicBed/main/img/SwiftUIPolyline_Project.png&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34; data-inline-image&gt;&#xA;&#xA;&#xA;先定义坐标点的数据结构，代码如下：&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【生活】记事一则</title>
-				<link>https://www.orechou.com/posts/2022/%E8%AE%B0%E4%BA%8B%E4%B8%80%E5%88%99/</link>
+				<link>https://blog.orechou.com/posts/2022/%E8%AE%B0%E4%BA%8B%E4%B8%80%E5%88%99/</link>
 				<pubDate>Sun, 13 Feb 2022 15:40:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2022/%E8%AE%B0%E4%BA%8B%E4%B8%80%E5%88%99/</guid>
+				<guid>https://blog.orechou.com/posts/2022/%E8%AE%B0%E4%BA%8B%E4%B8%80%E5%88%99/</guid>
 				<description>&lt;p&gt;下午，yoyo 和两支小🐱虎在😴。我坐在客厅写一些文字，记录一下心情。&lt;/p&gt;&#xA;&lt;p&gt;首先要说的是，年前我和 yoyo 在老家举办完了婚礼，虽然我们还没有领证，但终于我们也算是完成了去年最大、最重要的一个 OKR。现在 yoyo 也🤰🏻了，虽然这也是之前一直计划的事情，但当 ta 真的来了的事情，我内心除了惊喜 max，还是有些慌张的。这种慌张不能让 yoyo 看出来。年后没几天我跟 yoyo 就工作城市深圳了，这座城市是很忙碌、劳累的。所以这段时间，我也一直在考虑怎么让我们更加轻松一些。所以现在关注了本身工作之外的一些内容，例如 区块链、NFTs、美股等等，想要找到一些虽不能说完成跨越，但至少能让自己工作不那么累的事情。我也一直在考虑未来自由职业的道路，但无奈自己现在很缺乏自信和对自己的认同。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【MySQL】实现列表数据置顶</title>
-				<link>https://www.orechou.com/posts/2021/mysql_%E5%AE%9E%E7%8E%B0%E5%88%97%E8%A1%A8%E6%95%B0%E6%8D%AE%E7%BD%AE%E9%A1%B6/</link>
+				<link>https://blog.orechou.com/posts/2021/mysql_%E5%AE%9E%E7%8E%B0%E5%88%97%E8%A1%A8%E6%95%B0%E6%8D%AE%E7%BD%AE%E9%A1%B6/</link>
 				<pubDate>Mon, 16 Aug 2021 14:46:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2021/mysql_%E5%AE%9E%E7%8E%B0%E5%88%97%E8%A1%A8%E6%95%B0%E6%8D%AE%E7%BD%AE%E9%A1%B6/</guid>
+				<guid>https://blog.orechou.com/posts/2021/mysql_%E5%AE%9E%E7%8E%B0%E5%88%97%E8%A1%A8%E6%95%B0%E6%8D%AE%E7%BD%AE%E9%A1%B6/</guid>
 				<description>&lt;p&gt;有的列表获取的业务场景，需要根据一些条件将数据置顶。&lt;/p&gt;&#xA;&lt;p&gt;例如有一张表有 id 和 name 两个字段。数据表如下。&lt;/p&gt;&#xA;&lt;table&gt;&#xA;&#x9;&lt;thead&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;id&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;name&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/thead&gt;&#xA;&#x9;&lt;tbody&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;1&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;1_name&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;2&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;2_name&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;3&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;3_name&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;4&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;4_name&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;5&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;5_name&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;6&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;6_name&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;7&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;7_name&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;8&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;8_name&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;9&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;9_name&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;10&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;10_name&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;若需要将 id 为 5 和 7 的数据置顶，并且分页的 size 是 5 的话，我们的 SQL 可以这样写：&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【MySQL】慢 SQL 分析</title>
-				<link>https://www.orechou.com/posts/2021/mysql_%E6%85%A2-sql-%E5%88%86%E6%9E%90/</link>
+				<link>https://blog.orechou.com/posts/2021/mysql_%E6%85%A2-sql-%E5%88%86%E6%9E%90/</link>
 				<pubDate>Tue, 10 Aug 2021 12:30:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2021/mysql_%E6%85%A2-sql-%E5%88%86%E6%9E%90/</guid>
+				<guid>https://blog.orechou.com/posts/2021/mysql_%E6%85%A2-sql-%E5%88%86%E6%9E%90/</guid>
 				<description>&lt;h2 id=&#34;慢查询日志分析&#34;&gt;慢查询日志分析&lt;/h2&gt;&#xA;&lt;h3 id=&#34;设置慢查询&#34;&gt;设置慢查询&lt;/h3&gt;&#xA;&lt;p&gt;可以通过修改命令设置：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;设置开启：SET GLOBAL slow_query_log = 1; #默认未开启，开启会影响性能，mysql重启会失效&lt;/li&gt;&#xA;&lt;li&gt;查看是否开启：SHOW VARIABLES LIKE &amp;lsquo;%slow_query_log%&amp;rsquo;;&lt;/li&gt;&#xA;&lt;li&gt;设置阈值：SET GLOBAL long_query_time=3;&lt;/li&gt;&#xA;&lt;li&gt;查看阈值：SHOW 【GLOBAL】 VARIABLES LIKE &amp;rsquo;long_query_time%&amp;rsquo;; #重连或新开一个会话才能看到修改值&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;也可以通过修改配置文件设置，配置文件 my.conf 会一直生效，在[mysqld]下配置：&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>【MySQL】Explain</title>
-				<link>https://www.orechou.com/posts/2021/mysql_explain/</link>
+				<link>https://blog.orechou.com/posts/2021/mysql_explain/</link>
 				<pubDate>Fri, 06 Aug 2021 17:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2021/mysql_explain/</guid>
+				<guid>https://blog.orechou.com/posts/2021/mysql_explain/</guid>
 				<description>&lt;h1 id=&#34;mysql-explain&#34;&gt;MySQL Explain&lt;/h1&gt;&#xA;&lt;p&gt;Explain 是 MySQL 自带的查询优化器。&lt;/p&gt;&#xA;&lt;p&gt;使用 Explain + SQL 可查询出执行的相关信息，主要包含以下 10 个属性：&#xA;id, select_type, table, type, possible_key, key, key_len, ref, row, filtered, Extra&lt;/p&gt;&#xA;&lt;p&gt;数据库性能瓶颈，主要关注 CPU 和 IO。&lt;/p&gt;&#xA;&lt;h2 id=&#34;id&#34;&gt;id&lt;/h2&gt;&#xA;&lt;p&gt;反映的是表的读取顺序，或者查询中 SELECT 的执行顺序。&lt;/p&gt;</description>
 			</item>
 	</channel>

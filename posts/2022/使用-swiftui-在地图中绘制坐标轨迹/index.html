@@ -9,14 +9,14 @@
   <meta name="description" content="一直有想做属于自己的 App 的想法，零零散散地有学习一些内容，现在决定开启一个记录学习过程的系列博文，以此来巩固自己所学到的 iOS 开发知识和激励自己把第一个 App 实现出来。 脑海中一直有个做地图类应用的想法，本科做移动轨迹相关的毕业设计。此类应用主要包括地图（Map）、坐标点（Location）、绘 …">
   
   
-  <link rel="canonical" href="https://www.orechou.com/posts/2022/%E4%BD%BF%E7%94%A8-swiftui-%E5%9C%A8%E5%9C%B0%E5%9B%BE%E4%B8%AD%E7%BB%98%E5%88%B6%E5%9D%90%E6%A0%87%E8%BD%A8%E8%BF%B9/">
+  <link rel="canonical" href="https://blog.orechou.com/posts/2022/%E4%BD%BF%E7%94%A8-swiftui-%E5%9C%A8%E5%9C%B0%E5%9B%BE%E4%B8%AD%E7%BB%98%E5%88%B6%E5%9D%90%E6%A0%87%E8%BD%A8%E8%BF%B9/">
   <meta property="og:site_name" content="奥力手记">
   <meta property="og:title" content="使用 SwiftUI 在地图中绘制坐标轨迹">
-  <meta property="og:url" content="https://www.orechou.com/posts/2022/%E4%BD%BF%E7%94%A8-swiftui-%E5%9C%A8%E5%9C%B0%E5%9B%BE%E4%B8%AD%E7%BB%98%E5%88%B6%E5%9D%90%E6%A0%87%E8%BD%A8%E8%BF%B9/">
+  <meta property="og:url" content="https://blog.orechou.com/posts/2022/%E4%BD%BF%E7%94%A8-swiftui-%E5%9C%A8%E5%9C%B0%E5%9B%BE%E4%B8%AD%E7%BB%98%E5%88%B6%E5%9D%90%E6%A0%87%E8%BD%A8%E8%BF%B9/">
   <meta property="og:type" content="article">
   <meta property="og:description" content="一直有想做属于自己的 App 的想法，零零散散地有学习一些内容，现在决定开启一个记录学习过程的系列博文，以此来巩固自己所学到的 iOS 开发知识和激励自己把第一个 App 实现出来。 脑海中一直有个做地图类应用的想法，本科做移动轨迹相关的毕业设计。此类应用主要包括地图（Map）、坐标点（Location）、绘 …">
   
-    <meta property="og:image" content="https://www.orechou.com/images/og-default.png">
+    <meta property="og:image" content="https://blog.orechou.com/images/og-default.png">
   
   
 	<meta name="twitter:card" content="summary">
@@ -24,7 +24,7 @@
 	<meta name="twitter:description" content="一直有想做属于自己的 App 的想法，零零散散地有学习一些内容，现在决定开启一个记录学习过程的系列博文，以此来巩固自己所学到的 iOS 开发知识和激励自己把第一个 App 实现出来。 脑海中一直有个做地图类应用的想法，本科做移动轨迹相关的毕业设计。此类应用主要包括地图（Map）、坐标点（Location）、绘制轨迹（Polyline）几个要素。这篇博文将会使用 SwiftUI 在地图上连接坐标点绘制出轨迹。GPS 坐标数据可以在 microsoft 上下载。效果如下： 首先创建一个 SwiftUI 工程的项目，项目的文件组织如下： 先定义坐标点的数据结构，代码如下：">
 
   <link rel="icon" href="/favicon.ico">
-  <link rel="alternate" type="application/rss+xml" title="奥力手记" href="https://www.orechou.com/index.xml">
+  <link rel="alternate" type="application/rss+xml" title="奥力手记" href="https://blog.orechou.com/index.xml">
   <script>
     try {
       const theme = localStorage.getItem('kami-theme') || localStorage.getItem('theme');

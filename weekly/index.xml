@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Weekly on 奥力手记</title>
-		<link>https://www.orechou.com/weekly/</link>
+		<link>https://blog.orechou.com/weekly/</link>
 		<description>Recent content in Weekly on 奥力手记</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,19 +12,19 @@
 		
 			<lastBuildDate>Sun, 19 Jul 2026 17:00:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://www.orechou.com/weekly/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://blog.orechou.com/weekly/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>七日书 Vol.2</title>
-				<link>https://www.orechou.com/weekly/the-sennight-vol-002/</link>
+				<link>https://blog.orechou.com/weekly/the-sennight-vol-002/</link>
 				<pubDate>Sun, 19 Jul 2026 17:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/weekly/the-sennight-vol-002/</guid>
+				<guid>https://blog.orechou.com/weekly/the-sennight-vol-002/</guid>
 				<description>&lt;figure class=&#34;content-figure&#34;&gt;&#xA;    &lt;a href=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/the-sennight-vol-002-cover.jpg&#34; data-lightbox&gt;&lt;img src=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/the-sennight-vol-002-cover.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/a&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&lt;p&gt;周刊第二期就鸽了一周。hhh。照片拍摄于嘉美公园，右边是蔡家大桥。&lt;/p&gt;&#xA;&lt;h2 id=&#34;洞见---insights&#34;&gt;洞见 - Insights&lt;/h2&gt;&#xA;&lt;h3 id=&#34;chatgpt--codex-合并&#34;&gt;ChatGPT &amp;amp; Codex 合并&lt;/h3&gt;&#xA;&lt;p&gt;上周四 OpenAI 家的桌面版 ChatGPT 和 Codex 两个 app 合并了，先前是手机端的 ChatGPT 放入了 Codex，现在桌面版的也合并了。现在老桌面 ChatGPT 应用更新之后显示叫 ChatGPT Classic，而 Codex 更新之后直接就叫 ChatGPT 了。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>七日书 Vol.1</title>
-				<link>https://www.orechou.com/weekly/the-sennight-vol-001/</link>
+				<link>https://blog.orechou.com/weekly/the-sennight-vol-001/</link>
 				<pubDate>Sun, 05 Jul 2026 22:00:00 +0800</pubDate>
-				<guid>https://www.orechou.com/weekly/the-sennight-vol-001/</guid>
+				<guid>https://blog.orechou.com/weekly/the-sennight-vol-001/</guid>
 				<description>七日书，起刊！</description>
 			</item>
 	</channel>

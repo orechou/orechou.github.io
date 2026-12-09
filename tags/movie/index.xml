@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Movie on 奥力手记</title>
-		<link>https://www.orechou.com/tags/movie/</link>
+		<link>https://blog.orechou.com/tags/movie/</link>
 		<description>Recent content in Movie on 奥力手记</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Sun, 18 Jun 2023 23:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://www.orechou.com/tags/movie/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://blog.orechou.com/tags/movie/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>【观影】《The Flash》</title>
-				<link>https://www.orechou.com/posts/2023/the-flash/</link>
+				<link>https://blog.orechou.com/posts/2023/the-flash/</link>
 				<pubDate>Sun, 18 Jun 2023 23:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2023/the-flash/</guid>
+				<guid>https://blog.orechou.com/posts/2023/the-flash/</guid>
 				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Run, Barry, Run.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&#xA;&#xA;&#xA;  &lt;figure class=&#34;content-figure&#34;&gt;&#xA;    &lt;a href=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/flash.jpeg&#34; data-lightbox&gt;&lt;img src=&#34;https://orechou.oss-cn-shenzhen.aliyuncs.com/images/flash.jpeg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/a&gt;&#xA;    &#xA;  &lt;/figure&gt;&#xA;&#xA;&lt;p&gt;最终 DCEU 来到了它的完结，《The Flash》划上了最后的句号。一直以来 DCEU 超级英雄电影，跟 Marvel 电影一路爽不一样的地方，它在基于漫画背景故事下有一致的风格基调。《Man of Steel》、《Batman v Superman: Dawn of Justice》、《Zack Snyder&amp;rsquo;s Justice League》三部电影，从 14 年到 21 年，一路坎坷。但我认为是非常好的正义联盟系列漫改电影，故事清晰、人物立体。但扎导的退出，整个故事没法延续最后的高潮。但值得庆幸的是《The Flash》给了一个不错的告别。&lt;/p&gt;</description>
 			</item>
 	</channel>

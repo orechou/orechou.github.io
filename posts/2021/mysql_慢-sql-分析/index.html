@@ -10,15 +10,15 @@
 设置开启：SET GLOBAL slow_query_log = 1; #默认未开启，开启会影响性能，mysql重启会失效 查看是否开启：SHOW VARIABLES LIKE ‘%slow_query_log%’; 设置阈值：SET GLOBAL …">
   
   
-  <link rel="canonical" href="https://www.orechou.com/posts/2021/mysql_%E6%85%A2-sql-%E5%88%86%E6%9E%90/">
+  <link rel="canonical" href="https://blog.orechou.com/posts/2021/mysql_%E6%85%A2-sql-%E5%88%86%E6%9E%90/">
   <meta property="og:site_name" content="奥力手记">
   <meta property="og:title" content="【MySQL】慢 SQL 分析">
-  <meta property="og:url" content="https://www.orechou.com/posts/2021/mysql_%E6%85%A2-sql-%E5%88%86%E6%9E%90/">
+  <meta property="og:url" content="https://blog.orechou.com/posts/2021/mysql_%E6%85%A2-sql-%E5%88%86%E6%9E%90/">
   <meta property="og:type" content="article">
   <meta property="og:description" content="慢查询日志分析 设置慢查询 可以通过修改命令设置：
 设置开启：SET GLOBAL slow_query_log = 1; #默认未开启，开启会影响性能，mysql重启会失效 查看是否开启：SHOW VARIABLES LIKE ‘%slow_query_log%’; 设置阈值：SET GLOBAL …">
   
-    <meta property="og:image" content="https://www.orechou.com/images/og-default.png">
+    <meta property="og:image" content="https://blog.orechou.com/images/og-default.png">
   
   
 	<meta name="twitter:card" content="summary">
@@ -27,7 +27,7 @@
 设置开启：SET GLOBAL slow_query_log = 1; #默认未开启，开启会影响性能，mysql重启会失效 查看是否开启：SHOW VARIABLES LIKE ‘%slow_query_log%’; 设置阈值：SET GLOBAL long_query_time=3; 查看阈值：SHOW 【GLOBAL】 VARIABLES LIKE ’long_query_time%’; #重连或新开一个会话才能看到修改值 也可以通过修改配置文件设置，配置文件 my.conf 会一直生效，在[mysqld]下配置：">
 
   <link rel="icon" href="/favicon.ico">
-  <link rel="alternate" type="application/rss+xml" title="奥力手记" href="https://www.orechou.com/index.xml">
+  <link rel="alternate" type="application/rss+xml" title="奥力手记" href="https://blog.orechou.com/index.xml">
   <script>
     try {
       const theme = localStorage.getItem('kami-theme') || localStorage.getItem('theme');

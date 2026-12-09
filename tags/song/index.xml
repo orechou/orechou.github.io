@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Song on 奥力手记</title>
-		<link>https://www.orechou.com/tags/song/</link>
+		<link>https://blog.orechou.com/tags/song/</link>
 		<description>Recent content in Song on 奥力手记</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Thu, 28 Apr 2022 00:25:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://www.orechou.com/tags/song/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://blog.orechou.com/tags/song/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>【歌曲】Deadman&#39;s Gun &amp;&amp; That&#39;s The Way It Is</title>
-				<link>https://www.orechou.com/posts/2022/deadmans-gun/</link>
+				<link>https://blog.orechou.com/posts/2022/deadmans-gun/</link>
 				<pubDate>Thu, 28 Apr 2022 00:25:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2022/deadmans-gun/</guid>
+				<guid>https://blog.orechou.com/posts/2022/deadmans-gun/</guid>
 				<description>&lt;p&gt;成长道路是比较痛苦的，从青年一路走过来，自己的棱角被磨圆，没有了以往的神气。&#xA;往往在深夜的时候，想起曾经那些喜欢的英雄，都已过去，都已逝去。&#xA;而我才后知后觉，忘了告别。&lt;/p&gt;</description>
 			</item>
 	</channel>

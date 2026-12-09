@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Claude Code on 奥力手记</title>
-		<link>https://www.orechou.com/tags/claude-code/</link>
+		<link>https://blog.orechou.com/tags/claude-code/</link>
 		<description>Recent content in Claude Code on 奥力手记</description>
 		<generator>Hugo</generator>
 		<language>zh-CN</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Sat, 14 Mar 2026 22:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://www.orechou.com/tags/claude-code/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://blog.orechou.com/tags/claude-code/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>8个月从零到第一！Claude Code为什么能颠覆AI编程界？</title>
-				<link>https://www.orechou.com/posts/2026/02-why-claude-code-top-one/</link>
+				<link>https://blog.orechou.com/posts/2026/02-why-claude-code-top-one/</link>
 				<pubDate>Sat, 14 Mar 2026 22:00:00 +0000</pubDate>
-				<guid>https://www.orechou.com/posts/2026/02-why-claude-code-top-one/</guid>
+				<guid>https://blog.orechou.com/posts/2026/02-why-claude-code-top-one/</guid>
 				<description>&lt;p&gt;2025年5月，Claude Code悄然发布，几乎没有人把它当回事。&lt;/p&gt;&#xA;&lt;p&gt;彼时，GitHub Copilot已经深入企业血脉，Cursor凭借流畅的IDE体验赢得一大批开发者拥护，AI编程工具的格局看似已经固化。&lt;/p&gt;</description>
 			</item>
 	</channel>
