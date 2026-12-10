@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 28 Jul 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://blog.orechou.com/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>一些正在变化的事情</title>
+				<link>https://blog.orechou.com/diary/2026/12-10-something-changed/</link>
+				<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://blog.orechou.com/diary/2026/12-10-something-changed/</guid>
+				<description>&lt;p&gt;中午睡觉的时候翻了一下 Telegram ，看到了 23 年 4 月创建的一个 Channel，里面发了一些我当时用 Stable Diffusion 生成的图。突然恍神，如果那时就坚持下来做这件事情，那么到现在又有了多少积累了呢？&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>查理·芒格的投资原则检查清单</title>
 				<link>https://blog.orechou.com/diary/2026/07-28-charlie-munger-investing-principles-checklist/</link>
